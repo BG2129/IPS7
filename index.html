@@ -1,0 +1,1546 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sinau IPS Kelas VII — Persiapan ASAS Gasal 2026/2027</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Fredoka & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Fredoka"', 'sans-serif'],
+          },
+          colors: {
+            canvas: '#F8FAFC',
+            geo: {
+              light: '#F0F9FF',
+              soft: '#E0F2FE',
+              main: '#0284C7',
+              dark: '#0369A1',
+            },
+            eco: {
+              light: '#ECFDF5',
+              soft: '#D1FAE5',
+              main: '#059669',
+              dark: '#047857',
+            },
+            hist: {
+              light: '#FFFBEB',
+              soft: '#FEF3C7',
+              main: '#D97706',
+              dark: '#B45309',
+            },
+            soc: {
+              light: '#EEF2FF',
+              soft: '#E0E7FF',
+              main: '#4F46E5',
+              dark: '#3730A3',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Pola Garis Kontur Topografi Lembut pada Latar Belakang */
+    body {
+      background-color: #F8FAFC;
+      background-image: url("data:image/svg+xml,%3Csvg width='120' height='120' viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%230284c7' stroke-opacity='0.06' stroke-width='1.2'%3E%3Cpath d='M0 60 Q 30 35, 60 60 T 120 60'/%3E%3Cpath d='M0 90 Q 35 65, 65 90 T 120 90'/%3E%3Cpath d='M0 30 Q 25 10, 55 30 T 120 30'/%3E%3Ccircle cx='90' cy='25' r='12' stroke='%23059669' stroke-opacity='0.07'/%3E%3C/g%3E%3C/svg%3E");
+      color: #0F172A;
+      scroll-behavior: smooth;
+    }
+
+    @keyframes floatSlow {
+      0%, 100% { transform: translateY(0px) rotate(0deg); }
+      50% { transform: translateY(-6px) rotate(3deg); }
+    }
+    .animate-float {
+      animation: floatSlow 5.5s ease-in-out infinite;
+    }
+    .animate-float-delay {
+      animation: floatSlow 6.5s ease-in-out 1.5s infinite;
+    }
+
+    @media print {
+      header, nav, footer, .no-print { display: none !important; }
+      body { background: #FFFFFF !important; }
+      #view-kunci { display: block !important; }
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-sky-200 selection:text-slate-900">
+
+  <!-- Garis Aksen Warna-warni IPS di Atas -->
+  <div class="h-2 w-full bg-gradient-to-r from-geo-main via-eco-main via-hist-main to-soc-main no-print"></div>
+
+  <!-- HEADER UTAMA -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-sky-100 shadow-xs no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5">
+      <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-3">
+        <!-- Judul & Identitas -->
+        <div class="flex items-start sm:items-center gap-3">
+          <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-geo-main via-eco-main to-hist-main p-0.5 shadow-sm shrink-0">
+            <div class="w-full h-full bg-white rounded-[14px] flex items-center justify-center">
+              <!-- Ikon Kompas / Bola Dunia SVG -->
+              <svg class="w-6 h-6 text-geo-main" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" fill="#059669" fill-opacity="0.25"/>
+                <circle cx="12" cy="12" r="1.5" fill="#D97706"/>
+              </svg>
+            </div>
+          </div>
+          <div>
+            <div class="flex flex-wrap items-center gap-2">
+              <h1 class="font-display text-lg sm:text-xl font-bold text-slate-900 tracking-tight">
+                Sinau IPS Kelas VII — Persiapan ASAS Gasal 2026/2027
+              </h1>
+              <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-100 text-geo-dark border border-sky-200">
+                Kurikulum Merdeka
+              </span>
+            </div>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">
+              Rangkuman Materi Lengkap &amp; Simulasi 40 Soal Prediksi Sesuai Kisi-Kisi ASAS Gasal
+            </p>
+          </div>
+        </div>
+
+        <!-- Tombol Dukungan Kecil -->
+        <div class="flex items-center justify-between md:justify-end gap-2.5">
+          <span class="text-xs text-slate-500 hidden sm:inline">Semangat belajar malam ini!</span>
+          <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold text-white bg-gradient-to-r from-amber-500 to-rose-500 hover:from-amber-600 hover:to-rose-600 shadow-xs hover:shadow transition-all transform hover:-translate-y-0.5">
+            <span>Beri Dukungan ❤️</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- NAVIGASI TAB UTAMA -->
+      <nav class="mt-3 pt-2.5 border-t border-slate-100 grid grid-cols-2 sm:flex sm:flex-wrap gap-2" aria-label="Menu Navigasi Utama">
+        <button onclick="switchTab('rangkuman')" id="tab-btn-rangkuman"
+          class="main-tab-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-slate-900 text-white shadow-xs">
+          <span>📚 1. Rangkuman Materi</span>
+        </button>
+        <button onclick="switchTab('jelajah')" id="tab-btn-jelajah"
+          class="main-tab-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white text-slate-700 hover:bg-sky-50 border border-slate-200">
+          <span>🧭 2. Jelajah Interaktif</span>
+        </button>
+        <button onclick="switchTab('ujian')" id="tab-btn-ujian"
+          class="main-tab-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white text-slate-700 hover:bg-emerald-50 border border-slate-200">
+          <span>📝 3. Simulasi Ujian (40 Soal)</span>
+        </button>
+        <button onclick="switchTab('kunci')" id="tab-btn-kunci"
+          class="main-tab-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white text-slate-700 hover:bg-amber-50 border border-slate-200">
+          <span>🔑 4. Kunci &amp; Pembahasan</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO INFO BAR -->
+  <section class="relative overflow-hidden border-b border-sky-100 bg-gradient-to-r from-sky-50/90 via-emerald-50/70 to-amber-50/80 no-print">
+    <!-- Ornamen SVG Kompas & Daun Berkelanjutan -->
+    <svg class="hidden lg:block absolute left-6 top-2 w-14 h-14 text-geo-main/20 animate-float pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.5">
+      <circle cx="32" cy="32" r="24"/>
+      <polygon points="32,12 37,27 52,32 37,37 32,52 27,37 12,32 27,27" fill="currentColor" fill-opacity="0.2"/>
+    </svg>
+    <svg class="hidden lg:block absolute right-8 bottom-1 w-14 h-14 text-eco-main/20 animate-float-delay pointer-events-none" viewBox="0 0 64 64" fill="currentColor">
+      <path d="M50 14C30 14 14 26 14 46c0 2 0 4 .5 6C26 50 48 42 50 14zM22 44c6-8 14-14 22-18-8 6-14 13-18 20l-4-2z"/>
+    </svg>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex flex-col sm:flex-row items-center justify-between gap-2.5">
+      <div class="flex flex-wrap items-center justify-center sm:justify-start gap-2 text-xs font-bold">
+        <span class="px-3 py-1 rounded-full bg-white text-geo-dark border border-sky-200 shadow-2xs">🌍 Geografi &amp; Peta</span>
+        <span class="px-3 py-1 rounded-full bg-white text-soc-dark border border-indigo-200 shadow-2xs">🤝 Sosiologi &amp; Keluarga</span>
+        <span class="px-3 py-1 rounded-full bg-white text-hist-dark border border-amber-200 shadow-2xs">🏺 Sejarah Praaksara</span>
+        <span class="px-3 py-1 rounded-full bg-white text-eco-dark border border-emerald-200 shadow-2xs">🌱 Ekonomi &amp; SDGs</span>
+      </div>
+      <div class="text-xs text-slate-700 font-semibold text-center sm:text-right">
+        Format ASAS: <span class="text-geo-dark font-bold">25 PG + 10 Menjodohkan + 5 Uraian</span> | Waktu: <span class="text-eco-dark font-bold">120 Menit</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- KONTEN UTAMA -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+
+    <!-- ===================================================================== -->
+    <!-- TAB 1: RANGKUMAN MATERI LENGKAP (5 MODUL TEMATIK)                      -->
+    <!-- ===================================================================== -->
+    <div id="view-rangkuman" class="space-y-6">
+      <!-- Bar Filter & Pencarian Materi -->
+      <div class="bg-white p-4 rounded-2xl border border-slate-200 shadow-2xs flex flex-col lg:flex-row gap-3 items-stretch lg:items-center justify-between">
+        <div class="flex flex-wrap gap-1.5" role="group" aria-label="Filter Modul IPS">
+          <button onclick="filterModul('all')" data-modul="all" class="filter-modul-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-slate-900 text-white transition">
+            Semua Modul (5)
+          </button>
+          <button onclick="filterModul('m1')" data-modul="m1" class="filter-modul-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-soc-light text-soc-dark border border-indigo-200 hover:bg-indigo-100 transition">
+            1. Keluarga &amp; Interaksi
+          </button>
+          <button onclick="filterModul('m2')" data-modul="m2" class="filter-modul-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-geo-light text-geo-dark border border-sky-200 hover:bg-sky-100 transition">
+            2. Letak, Peta &amp; Iklim
+          </button>
+          <button onclick="filterModul('m3')" data-modul="m3" class="filter-modul-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-hist-light text-hist-dark border border-amber-200 hover:bg-amber-100 transition">
+            3. Praaksara &amp; Nenek Moyang
+          </button>
+          <button onclick="filterModul('m4')" data-modul="m4" class="filter-modul-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-eco-light text-eco-dark border border-emerald-200 hover:bg-emerald-100 transition">
+            4. Alam &amp; Berkelanjutan
+          </button>
+          <button onclick="filterModul('m5')" data-modul="m5" class="filter-modul-btn px-3 py-1.5 rounded-xl text-xs font-bold bg-rose-50 text-rose-700 border border-rose-200 hover:bg-rose-100 transition">
+            5. Kelangkaan Ekonomi
+          </button>
+        </div>
+
+        <div class="relative w-full lg:w-72">
+          <input type="text" id="searchInput" oninput="searchMateri()" placeholder="Cari materi (mis. Menhir, Akulturasi, Yunnan)..."
+            class="w-full pl-9 pr-4 py-2 text-xs sm:text-sm bg-slate-50 border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-geo-main focus:bg-white transition" />
+          <svg class="w-4 h-4 text-slate-400 absolute left-3 top-2.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- MODUL 1: KELUARGA, SOSIALISASI & INTERAKSI SOSIAL -->
+      <section data-modul-id="m1" class="modul-section bg-white rounded-3xl border-2 border-indigo-100 shadow-2xs overflow-hidden">
+        <div class="bg-gradient-to-r from-soc-main to-indigo-500 px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi PG 1, 6, 16–18 • Menjodohkan 6–8 • Uraian 3</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">Modul 1: Keluarga, Sosialisasi &amp; Interaksi Sosial</h2>
+          </div>
+          <span class="text-3xl hidden sm:inline">🤝</span>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-5">
+          <!-- Peran & Fungsi Keluarga -->
+          <div class="materi-card bg-indigo-50/50 rounded-2xl p-4 border border-indigo-100">
+            <h3 class="font-display text-base sm:text-lg font-bold text-soc-dark">1. Peran dan Fungsi Keluarga</h3>
+            <p class="text-xs sm:text-sm text-slate-700 mt-1">Keluarga merupakan unit sosial terkecil dan lingkungan pendidikan pertama serta utama bagi anak. Fungsi pokok keluarga meliputi:</p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 mt-3 text-xs">
+              <div class="bg-white p-3 rounded-xl border border-indigo-100">
+                <strong class="text-soc-dark block">a. Fungsi Reproduksi</strong>
+                <span class="text-slate-600">Melanjutkan keturunan secara sah dan terencana untuk menjaga kelangsungan generasi.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-indigo-100">
+                <strong class="text-soc-dark block">b. Fungsi Ekonomi</strong>
+                <span class="text-slate-600">Orang tua bekerja mencari nafkah untuk memenuhi kebutuhan sandang, pangan, papan, dan pendidikan anak.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-indigo-100">
+                <strong class="text-soc-dark block">c. Fungsi Proteksi</strong>
+                <span class="text-slate-600">Memberikan perlindungan fisik, rasa aman, serta ketenteraman psikologis bagi seluruh anggota keluarga.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-indigo-100">
+                <strong class="text-soc-dark block">d. Fungsi Sosialisasi</strong>
+                <span class="text-slate-600">Menanamkan nilai, norma, budi pekerti, bahasa, dan aturan sopan santun sejak dini.</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-indigo-100">
+                <strong class="text-soc-dark block">e. Fungsi Afeksi</strong>
+                <span class="text-slate-600">Memberikan kasih sayang, perhatian, kehangatan emosional, dan keakraban antaranggota keluarga.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Agen Sosialisasi -->
+          <div class="materi-card">
+            <h3 class="font-display text-base sm:text-lg font-bold text-soc-dark mb-2">2. Agen-Agen Sosialisasi</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                <strong class="text-slate-900">1. Keluarga (Primer):</strong> Agen pertama yang membentuk dasar kepribadian dan kebiasaan awal anak.
+              </div>
+              <div class="p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-200">
+                <strong class="text-soc-dark">2. Teman Sebaya (Peer Group):</strong> Sangat kuat memengaruhi gaya bicara, tren berpakaian, dan pergaulan pada masa remaja.
+              </div>
+              <div class="p-3.5 rounded-2xl bg-slate-50 border border-slate-200">
+                <strong class="text-slate-900">3. Lembaga Pendidikan (Sekolah):</strong> Mengajarkan ilmu pengetahuan, kedisiplinan tata tertib, dan kerja sama sosial formal.
+              </div>
+              <div class="p-3.5 rounded-2xl bg-indigo-50/70 border border-indigo-200">
+                <strong class="text-soc-dark">4. Media Massa &amp; Media Sosial:</strong> Menyebarkan informasi global secara cepat; berdampak positif bila dipakai mencari sumber belajar dan diskusi tugas.
+              </div>
+            </div>
+          </div>
+
+          <!-- Bentuk & Faktor Interaksi Sosial -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+            <div class="materi-card p-4 rounded-2xl bg-sky-50/50 border border-sky-200 text-xs">
+              <h4 class="font-display font-bold text-geo-dark text-sm sm:text-base mb-2">3. Bentuk-Bentuk Interaksi Sosial</h4>
+              <p class="font-bold text-emerald-700">A. Proses Asosiatif (Mengarah pada Persatuan):</p>
+              <ul class="list-disc list-inside space-y-1 text-slate-700 mt-1 mb-2.5">
+                <li><strong>Kerja Sama (Cooperation):</strong> Usaha bersama mencapai tujuan bersama (contoh: gotong royong menggalang bantuan korban banjir).</li>
+                <li><strong>Akomodasi:</strong> Upaya meredakan pertentangan/konflik (mediasi, arbitrase, kompromi).</li>
+                <li><strong>Akulturasi:</strong> Percampuran dua kebudayaan atau lebih yang menghasilkan budaya baru <em>tanpa menghilangkan</em> ciri khas budaya asli (contoh: <strong>Musik Keroncong</strong> perpaduan Portugis &amp; Nusantara, Masjid Menara Kudus).</li>
+                <li><strong>Asimilasi:</strong> Peleburan dua budaya menjadi budaya baru sehingga ciri khas budaya lama melebur/hilang.</li>
+              </ul>
+              <p class="font-bold text-rose-700">B. Proses Disosiatif (Mengarah pada Perpecahan):</p>
+              <p class="text-slate-700 mt-0.5">Meliputi <strong>Persaingan (Kompetisi)</strong>, <strong>Kontravensi</strong> (sikap tidak suka tersembunyi/hasutan), dan <strong>Pertentangan (Konflik)</strong>.</p>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-indigo-50/50 border border-indigo-200 text-xs">
+              <h4 class="font-display font-bold text-soc-dark text-sm sm:text-base mb-2">4. Faktor Pendorong Interaksi Sosial</h4>
+              <ul class="space-y-1.5 text-slate-700">
+                <li><strong>• Imitasi:</strong> Tindakan meniru sebagian perilaku, penampilan, atau gaya orang lain secara sementara.</li>
+                <li><strong>• Identifikasi:</strong> Kecenderungan dalam diri seseorang untuk <em>menjadi sama persis</em> dengan tokoh idola/publik secara mendalam (meniru gaya hidup, pola pikir, hingga karakter).</li>
+                <li><strong>• Sugesti:</strong> Pengaruh pandangan/sikap yang diterima seseorang tanpa berpikir panjang dari pihak berwibawa atau iklan.</li>
+                <li><strong>• Simpati:</strong> Rasa tertarik atau ikut merasakan sedih/senang atas keadaan orang lain secara emosional.</li>
+                <li><strong>• Empati:</strong> Simpati mendalam yang diwujudkan melalui <strong>tindakan nyata</strong> menolong orang lain (contoh: langsung menyumbang pakaian/makanan untuk korban banjir).</li>
+                <li><strong>• Motivasi:</strong> Dorongan semangat dari dalam diri maupun orang lain untuk mencapai tujuan positif.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODUL 2: LETAK INDONESIA, PETA, CUACA & INTERAKSI ANTARWILAYAH -->
+      <section data-modul-id="m2" class="modul-section bg-white rounded-3xl border-2 border-sky-100 shadow-2xs overflow-hidden">
+        <div class="bg-gradient-to-r from-geo-main to-cyan-500 px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi PG 2–5, 7 • Menjodohkan 1–2 • Uraian 1</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">Modul 2: Letak Indonesia, Peta, Iklim &amp; Interaksi Wilayah</h2>
+          </div>
+          <span class="text-3xl hidden sm:inline">🌍</span>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-5">
+          <!-- Letak Geografis & Geologis -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+            <div class="materi-card p-4 rounded-2xl bg-sky-50/70 border border-sky-200">
+              <h3 class="font-display font-bold text-geo-dark text-base">1. Letak Geografis Indonesia &amp; Dampaknya</h3>
+              <p class="text-slate-700 mt-1.5">
+                Indonesia terletak di posisi silang strategis antara <strong>dua benua</strong> (Benua Asia dan Benua Australia) serta <strong>dua samudra</strong> (Samudra Hindia dan Samudra Pasifik).
+              </p>
+              <p class="text-slate-700 mt-2">
+                <strong>Dampak Ekonomi &amp; Pariwisata:</strong> Berada di jalur pelayaran dan perdagangan internasional serta memiliki keindahan alam tropis yang menarik wisatawan mancanegara. Hal ini membuka lapangan kerja (pemandu wisata, penginapan, kuliner, cenderamata) dan meningkatkan pendapatan masyarakat.
+              </p>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-amber-50/70 border border-amber-200">
+              <h3 class="font-display font-bold text-hist-dark text-base">2. Letak Geologis &amp; Manfaat Abu Vulkanik</h3>
+              <p class="text-slate-700 mt-1.5">
+                Indonesia berada di pertemuan tiga lempeng tektonik aktif (Indo-Australia, Eurasia, Pasifik) dan dilalui jalur <em>Ring of Fire</em> sehingga memiliki banyak gunung berapi.
+              </p>
+              <p class="text-slate-700 mt-2">
+                <strong>Manfaat Positif Erupsi:</strong> Endapan <strong>abu vulkanik</strong> mengandung unsur hara dan mineral tinggi yang <strong>menyuburkan tanah pertanian</strong> di sekitar lereng gunung sehingga hasil panen sayuran dan buah melimpah.
+              </p>
+            </div>
+          </div>
+
+          <!-- Komponen Peta & Langkah Membuat Peta Sekolah -->
+          <div class="materi-card bg-slate-50 rounded-2xl p-4 border border-slate-200 text-xs">
+            <h3 class="font-display font-bold text-slate-900 text-base mb-2">3. Komponen Peta &amp; Langkah Membuat Peta Sekolah</h3>
+            <p class="text-slate-700 mb-2.5">
+              <strong>Peta</strong> adalah gambaran permukaan bumi pada bidang datar yang diperkecil menggunakan skala. Agar peta lingkungan sekolah mudah dibaca, perlu dilengkapi komponen: <strong>Judul Peta</strong>, <strong>Skala Peta</strong> (perbandingan jarak peta dan jarak sebenarnya), <strong>Orientasi/Penunjuk Arah Mata Angin</strong> (Utara ke atas), <strong>Simbol Peta</strong>, <strong>Legenda</strong> (keterangan simbol), dan <strong>Garis Tepi</strong>.
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+              <div class="bg-white p-3 rounded-xl border border-sky-200">
+                <strong class="text-geo-dark block">📍 Simbol Titik</strong>
+                <span class="text-slate-600">Menunjukkan lokasi objek spesifik (ibu kota, gunung, pelabuhan, ruang kelas, kantor guru).</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-sky-200">
+                <strong class="text-geo-dark block">〰️ Simbol Garis</strong>
+                <span class="text-slate-600">Menunjukkan kenampakan memanjang (jalan raya, sungai, batas wilayah, rel kereta api).</span>
+              </div>
+              <div class="bg-white p-3 rounded-xl border border-sky-200">
+                <strong class="text-geo-dark block">🟩 Simbol Area (Luasan)</strong>
+                <span class="text-slate-600">Menunjukkan wilayah berluasan (danau, rawa, hutan, sawah, lapangan upacara).</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Cuaca/Iklim & Interaksi Desa-Kota -->
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+            <div class="materi-card p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
+              <h4 class="font-display font-bold text-eco-dark text-sm sm:text-base">4. Iklim Muson &amp; Pola Tanam Petani</h4>
+              <p class="text-slate-700 mt-1.5">
+                Indonesia beriklim tropis dengan dua musim utama: <strong>Musim Hujan</strong> (dipengaruhi angin muson barat, Okt–Apr) dan <strong>Musim Kemarau</strong> (angin muson timur, Apr–Okt). Petani menyesuaikan jenis tanaman dengan ketersediaan air: menanam <strong>padi</strong> saat musim hujan karena butuh banyak air, lalu beralih menanam <strong>palawija (jagung, kedelai, kacang tanah)</strong> saat musim kemarau yang hemat air.
+              </p>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-sky-50/60 border border-sky-200">
+              <h4 class="font-display font-bold text-geo-dark text-sm sm:text-base">5. Interaksi Antarwilayah (Desa dan Kota)</h4>
+              <p class="text-slate-700 mt-1.5">
+                <strong>Desa</strong> berciri agraris, kepadatan penduduk rendah, dan penghasil bahan pangan/tenaga kerja. <strong>Kota</strong> berciri pusat industri, jasa, pendidikan, dan teknologi. <strong>Dampak positif interaksi desa-kota:</strong> terpenuhinya kebutuhan pangan warga kota dari desa, masuknya teknologi pertanian dan pendidikan ke desa, serta meningkatnya pendapatan penduduk kedua wilayah.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODUL 3: ZAMAN PRAAKSARA & ASAL-USUL NENEK MOYANG -->
+      <section data-modul-id="m3" class="modul-section bg-white rounded-3xl border-2 border-amber-100 shadow-2xs overflow-hidden">
+        <div class="bg-gradient-to-r from-hist-main to-orange-500 px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi PG 8–12, 19–22 • Menjodohkan 3–4, 9 • Uraian 2</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">Modul 3: Zaman Praaksara, Nenek Moyang &amp; Diaspora</h2>
+          </div>
+          <span class="text-3xl hidden sm:inline">🏺</span>
+        </div>
+
+        <div class="p-5 sm:p-6 space-y-5">
+          <!-- Periodisasi Praaksara -->
+          <div class="materi-card">
+            <h3 class="font-display text-base sm:text-lg font-bold text-hist-dark mb-2.5">1. Pembagian Zaman Praaksara &amp; Peninggalannya</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-xs">
+              <div class="p-3 rounded-2xl bg-amber-50/70 border border-amber-200">
+                <strong class="text-hist-dark block">1. Paleolitikum (Batu Tua)</strong>
+                <p class="text-slate-700 mt-1">Hidup berpindah-pindah (<em>nomaden</em>), berburu &amp; meramu (<em>food gathering</em>), tinggal di dekat sumber air/sungai. Alat masih kasar: <strong>kapak perimbas</strong> dan alat serpih (<em>flakes</em>).</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-orange-50/70 border border-orange-200">
+                <strong class="text-orange-800 block">2. Mesolitikum (Batu Tengah)</strong>
+                <p class="text-slate-700 mt-1">Mulai hidup semi-menetap di gua payung (<strong>Abris Sous Roche</strong>) dan tepi pantai dengan peninggalan sampah kerang (<strong>Kjokkenmoddinger</strong>) serta <em>pebble</em>.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-emerald-50/70 border border-emerald-200">
+                <strong class="text-eco-dark block">3. Neolitikum (Batu Muda)</strong>
+                <p class="text-slate-700 mt-1">Terjadi revolusi kebudayaan dari <em>food gathering</em> ke <strong>food producing</strong> (bercocok tanam, beternak, menetap/sedenter). Alat diasah halus: <strong>kapak persegi</strong> &amp; <strong>kapak lonjong</strong>.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-amber-50/70 border border-amber-200">
+                <strong class="text-hist-dark block">4. Megalitikum (Batu Besar)</strong>
+                <p class="text-slate-700 mt-1">Bangunan batu besar untuk pemujaan roh leluhur: <strong>Menhir</strong> (tugu batu), <strong>Dolmen</strong> (meja sesaji), <strong>Sarkofagus</strong> (peti mayat lesung batu), <strong>Waruga</strong> (kubur batu kubus Minahasa), <strong>Punden Berundak</strong>.</p>
+              </div>
+              <div class="p-3 rounded-2xl bg-purple-50/70 border border-purple-200">
+                <strong class="text-purple-800 block">5. Perundagian (Zaman Logam)</strong>
+                <p class="text-slate-700 mt-1">Mampu melebur perunggu &amp; besi (teknik <em>a cire perdue</em>). Peninggalan: <strong>Nekara</strong> (genderang upacara panggil hujan), <strong>Moko</strong> (mas kawin di Alor), <strong>Kapak Corong</strong>, bejana perunggu.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asal-usul Nenek Moyang & Diaspora -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+            <div class="materi-card p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+              <h4 class="font-display font-bold text-hist-dark text-sm sm:text-base mb-2">2. Teori &amp; Jalur Kedatangan Nenek Moyang</h4>
+              <ul class="space-y-1.5 text-slate-700">
+                <li><strong>• Teori Yunnan:</strong> Nenek moyang berasal dari Yunnan (Tiongkok Selatan) yang bermigrasi dalam dua gelombang: <strong>Proto Melayu</strong> (Melayu Tua, membawa kapak persegi via jalur barat &amp; kapak lonjong via jalur timur; keturunannya Dayak, Toraja, Batak) dan <strong>Deutero Melayu</strong> (Melayu Muda, membawa kebudayaan logam Dongson; keturunannya Jawa, Bugis, Minangkabau).</li>
+                <li><strong>• Teori Out of Taiwan &amp; Bukti Genetika:</strong> Penelitian DNA/genetika menunjukkan kesamaan penanda genetik dan rumpun bahasa <strong>Austronesia</strong> antara penduduk Taiwan dan kepulauan Nusantara.</li>
+                <li><strong>• Teori Nusantara &amp; Out of Africa:</strong> Teori Nusantara menyatakan asal-usul berasal dari wilayah Indonesia sendiri (M. Yamin), sedangkan Out of Africa menelusuri migrasi awal <em>Homo sapiens</em> dari Afrika.</li>
+              </ul>
+            </div>
+
+            <div class="materi-card p-4 rounded-2xl bg-sky-50/60 border border-sky-200">
+              <h4 class="font-display font-bold text-geo-dark text-sm sm:text-base mb-2">3. Diaspora Indonesia &amp; Interaksi Budaya</h4>
+              <p class="text-slate-700 leading-relaxed">
+                <strong>Diaspora Indonesia</strong> adalah warga negara Indonesia maupun keturunan Indonesia yang tinggal, belajar, atau bekerja di luar negeri.
+              </p>
+              <p class="text-slate-700 mt-2 leading-relaxed">
+                <strong>Peran Penting Diaspora:</strong> Mampu <strong>beradaptasi</strong> dengan aturan negara setempat sekaligus menjadi <strong>duta budaya</strong> yang melestarikan serta memperkenalkan identitas Indonesia (seperti membuka restoran kuliner Nusantara, pertunjukan gamelan/tari tradisional, pemakaian batik, dan pengajaran bahasa Indonesia).
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODUL 4: INTERAKSI MANUSIA DENGAN ALAM & PEMBANGUNAN BERKELANJUTAN -->
+      <section data-modul-id="m4" class="modul-section bg-white rounded-3xl border-2 border-emerald-100 shadow-2xs overflow-hidden">
+        <div class="bg-gradient-to-r from-eco-main to-teal-500 px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi PG 13–15, 23–24 • Menjodohkan 5, 10 • Uraian 5</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">Modul 4: Interaksi Manusia-Alam &amp; Pembangunan Berkelanjutan</h2>
+          </div>
+          <span class="text-3xl hidden sm:inline">🌱</span>
+        </div>
+
+        <div class="p-5 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs sm:text-sm">
+          <div class="materi-card p-4 rounded-2xl bg-emerald-50/60 border border-emerald-200">
+            <h3 class="font-display font-bold text-eco-dark text-base">1. Pencemaran Lingkungan &amp; Pengolahan Sampah</h3>
+            <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+              <li><strong>• Emisi Kendaraan Bermotor:</strong> Penggunaan kendaraan berbahan bakar fosil berlebihan menghasilkan gas karbon monoksida yang memicu <strong>pencemaran udara</strong> dan pemanasan global.</li>
+              <li><strong>• Dampak Membuang Sampah Sembarangan:</strong> Menyumbat aliran sungai sehingga memicu <strong>banjir</strong>, mencemari tanah/air, dan menimbulkan wabah penyakit.</li>
+              <li><strong>• Penanggulangan Kebakaran Hutan:</strong> Tidak membuka lahan dengan cara membakar (<em>slash and burn</em>), membuat sekat bakar, patroli hutan, dan reboisasi.</li>
+              <li><strong>• Pengolahan Sampah Tepat Guna:</strong> Sampah organik diolah menjadi <strong>pupuk kompos</strong>; sampah anorganik (plastik/kaleng) dikelola melalui prinsip <strong>3R (Reduce, Reuse, Recycle)</strong> dan <strong>Bank Sampah</strong> agar bernilai ekonomi.</li>
+            </ul>
+          </div>
+
+          <div class="materi-card p-4 rounded-2xl bg-teal-50/60 border border-teal-200">
+            <h3 class="font-display font-bold text-teal-900 text-base">2. Pembangunan Berkelanjutan (SDGs)</h3>
+            <p class="text-xs text-slate-700 mt-1.5">
+              <strong>Pembangunan Berkelanjutan</strong> adalah pembangunan yang memenuhi kebutuhan masa kini tanpa mengorbankan kemampuan generasi mendatang untuk memenuhi kebutuhannya.
+            </p>
+            <ul class="mt-2 space-y-1.5 text-xs text-slate-700">
+              <li><strong>• Lampu &amp; Panel Tenaga Surya:</strong> Memanfaatkan energi matahari yang terbarukan dan ramah lingkungan sehingga <strong>menghemat sumber daya alam tak terbarukan</strong> (batu bara/minyak bumi) serta mengurangi polusi karbon (mendukung SDGs Energi Bersih).</li>
+              <li><strong>• Rehabilitasi Hutan Mangrove:</strong> Penebangan mangrove merusak ekosistem pesisir. Solusi berkelanjutannya adalah <strong>reboisasi/penanaman kembali bibit mangrove</strong> serta pengelolaan ekowisata berbasis masyarakat untuk mencegah abrasi pantai.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- MODUL 5: KELANGKAAN & KEBUTUHAN MANUSIA -->
+      <section data-modul-id="m5" class="modul-section bg-white rounded-3xl border-2 border-rose-100 shadow-2xs overflow-hidden">
+        <div class="bg-gradient-to-r from-rose-500 to-amber-500 px-6 py-4 text-white flex items-center justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider bg-white/20 px-2.5 py-0.5 rounded-full">Kisi-kisi PG 25 • Uraian 4</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold mt-1">Modul 5: Kelangkaan &amp; Upaya Mengatasinya</h2>
+          </div>
+          <span class="text-3xl hidden sm:inline">⚖️</span>
+        </div>
+
+        <div class="p-5 sm:p-6 grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
+          <div class="materi-card p-4 rounded-2xl bg-rose-50/60 border border-rose-200">
+            <h3 class="font-display font-bold text-rose-800 text-base">1. Faktor Penyebab &amp; Dampak Kelangkaan</h3>
+            <p class="text-slate-700 mt-1.5 leading-relaxed">
+              <strong>Kelangkaan (Scarcity)</strong> terjadi ketika kebutuhan manusia yang tidak terbatas berhadapan dengan alat pemuas kebutuhan (sumber daya) yang terbatas.
+            </p>
+            <p class="text-slate-700 mt-2 leading-relaxed">
+              <strong>Contoh Kasus Hari Raya:</strong> Menjelang hari raya, permintaan masyarakat terhadap bahan pokok (cabai, daging, gula) melonjak tajam sementara pasokan tetap. Dampaknya adalah <strong>terjadi kelangkaan barang di pasar dan kenaikan harga barang (inflasi)</strong> sehingga daya beli masyarakat menurun.
+            </p>
+          </div>
+
+          <div class="materi-card p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+            <h3 class="font-display font-bold text-hist-dark text-base">2. Gagasan Mengatasi Kelangkaan BBM</h3>
+            <p class="text-slate-700 mt-1.5">Ketika terjadi antrean panjang BBM di berbagai daerah, solusi strategis yang dapat dilakukan antara lain:</p>
+            <ul class="list-disc list-inside space-y-1 text-slate-700 mt-1.5">
+              <li>Melakukan <strong>penghematan energi</strong> dan beralih menggunakan <strong>transportasi umum</strong> atau bersepeda untuk jarak dekat.</li>
+              <li>Mengembangkan dan beralih ke <strong>energi alternatif terbarukan</strong> (kendaraan listrik, biodiesel/bioetanol, panel surya).</li>
+              <li>Memperbaiki kelancaran <strong>jalur distribusi BBM</strong> dan mengawasi penyaluran subsidi agar tepat sasaran dan tidak ditimbun.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 2: JELAJAH INTERAKTIF IPS (LINI MASA PRAAKSARA & SIMBOL PETA)     -->
+    <!-- ===================================================================== -->
+    <div id="view-jelajah" class="hidden space-y-6">
+      <!-- Widget 1: Lini Masa Praaksara Interaktif -->
+      <section class="bg-white rounded-3xl border-2 border-amber-100 p-5 sm:p-6 shadow-2xs">
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-hist-light text-hist-dark">Eksplorasi Sejarah Praaksara</span>
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">🏺 Lini Masa Kehidupan &amp; Artefak Zaman Praaksara</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">Klik setiap periode zaman di bawah untuk membandingkan pola hunian, cara memperoleh makanan, dan peninggalan artefaknya!</p>
+
+        <div class="grid grid-cols-2 sm:grid-cols-5 gap-2 mt-4" id="era-buttons">
+          <!-- Diisi via JS -->
+        </div>
+
+        <div id="era-detail-card" class="mt-4 p-5 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200">
+          <!-- Diisi via JS -->
+        </div>
+      </section>
+
+      <!-- Widget 2: Kartu Uji Cepat Simbol Peta & Faktor Interaksi -->
+      <section class="bg-white rounded-3xl border-2 border-sky-100 p-5 sm:p-6 shadow-2xs">
+        <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-geo-light text-geo-dark">Latihan Konsep Cepat</span>
+        <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">🧭 Kartu Balik Cepat: Simbol Peta &amp; Faktor Interaksi Sosial</h2>
+        <p class="text-xs sm:text-sm text-slate-600 mt-1">Klik setiap kartu untuk mengecek ingatanmu sebelum masuk ke simulasi 40 soal!</p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 mt-4" id="quick-cards-grid">
+          <!-- Diisi via JS -->
+        </div>
+      </section>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 3: SIMULASI UJIAN ASAS IPS (40 SOAL SESUAI KISI-KISI)             -->
+    <!-- ===================================================================== -->
+    <div id="view-ujian" class="hidden space-y-6">
+      <!-- Panel Kontrol Timer & Progres -->
+      <div class="bg-white rounded-2xl border-2 border-sky-100 p-4 shadow-2xs flex flex-col md:flex-row items-center justify-between gap-4">
+        <div class="flex items-center gap-4">
+          <div class="px-4 py-2 rounded-xl bg-sky-50 border border-sky-200 text-center">
+            <span class="text-[10px] font-bold uppercase tracking-wider text-geo-dark block">Waktu Ujian</span>
+            <span id="exam-timer" class="font-display text-lg font-bold text-slate-900">120:00</span>
+          </div>
+          <div>
+            <p class="text-xs sm:text-sm font-bold text-slate-800">
+              Terjawab: <span id="answered-count" class="text-geo-main">0</span> / 40 Soal
+            </p>
+            <div class="w-40 sm:w-56 h-2.5 bg-slate-100 rounded-full overflow-hidden mt-1.5">
+              <div id="progress-bar" class="h-full bg-gradient-to-r from-geo-main via-eco-main to-hist-main transition-all duration-300" style="width: 0%"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-2 w-full md:w-auto justify-end">
+          <button onclick="resetExam()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 transition">
+            ↺ Ulangi Ujian
+          </button>
+          <button onclick="submitExam()" class="px-5 py-2 rounded-xl text-xs sm:text-sm font-bold text-white bg-gradient-to-r from-geo-main to-eco-main hover:opacity-95 shadow-xs transition">
+            ✓ Selesai &amp; Koreksi Nilai
+          </button>
+        </div>
+      </div>
+
+      <!-- Banner Skor Hasil Evaluasi -->
+      <div id="score-banner" class="hidden rounded-3xl p-6 bg-gradient-to-r from-sky-50 via-emerald-50 to-amber-50 border-2 border-emerald-300 shadow-sm">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div>
+            <span class="px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800">Hasil Simulasi ASAS Gasal IPS</span>
+            <h2 class="font-display text-2xl font-bold text-slate-900 mt-2">
+              Skor Akhir Kamu: <span id="final-score" class="text-geo-main">0</span> / 100
+            </h2>
+            <p id="score-summary" class="text-sm text-slate-700 mt-1"></p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <div class="px-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-center">
+              <span class="text-xs text-slate-500 block">Objektif (PG + Jodoh)</span>
+              <strong id="obj-score-detail" class="text-base text-slate-900">0 / 35 Benar</strong>
+            </div>
+            <div class="px-4 py-2.5 rounded-2xl bg-white border border-slate-200 text-center">
+              <span class="text-xs text-slate-500 block">Status KKM (75)</span>
+              <strong id="kkm-status" class="text-base text-emerald-600">LULUS</strong>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Peta Navigasi Nomor 1 - 40 -->
+      <details class="bg-white rounded-2xl border border-slate-200 p-4 shadow-2xs" open>
+        <summary class="text-xs sm:text-sm font-bold text-slate-700 cursor-pointer select-none">
+          🧭 Peta Navigasi Nomor Soal (1–25 PG | 26–35 Menjodohkan | 36–40 Uraian)
+        </summary>
+        <div id="question-nav-grid" class="grid grid-cols-8 sm:grid-cols-10 md:grid-cols-20 gap-1.5 mt-3"></div>
+      </details>
+
+      <!-- BAGIAN A: PILIHAN GANDA (1 - 25) -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-xl bg-geo-main text-white font-display font-bold text-sm">BAGIAN A</span>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">Pilihan Ganda (Nomor 1 – 25)</h3>
+        </div>
+        <div id="pg-container" class="space-y-4"></div>
+      </div>
+
+      <!-- BAGIAN B: MENJODOHKAN (26 - 35 / Kisi-kisi Menjodohkan 1 - 10) -->
+      <div class="space-y-4 pt-4">
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-xl bg-eco-main text-white font-display font-bold text-sm">BAGIAN B</span>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">Menjodohkan (Nomor 26 – 35 / Kisi-kisi No. 1–10)</h3>
+        </div>
+        <div class="bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-2xs">
+          <p class="text-xs sm:text-sm text-slate-600 mb-4">
+            Pasangkan pernyataan pada kolom kiri dengan konsep/istilah yang paling tepat pada menu pilihan di sebelah kanan!
+          </p>
+          <div id="matching-container" class="space-y-3"></div>
+        </div>
+      </div>
+
+      <!-- BAGIAN C: URAIAN (36 - 40 / Kisi-kisi Uraian 1 - 5) -->
+      <div class="space-y-4 pt-4">
+        <div class="flex items-center gap-2">
+          <span class="px-3 py-1 rounded-xl bg-hist-main text-white font-display font-bold text-sm">BAGIAN C</span>
+          <h3 class="font-display text-lg sm:text-xl font-bold text-slate-900">Soal Uraian (Nomor 36 – 40 / Kisi-kisi No. 1–5)</h3>
+        </div>
+        <div id="essay-container" class="space-y-4"></div>
+      </div>
+
+      <div class="flex justify-center pt-4 pb-6">
+        <button onclick="submitExam()" class="px-8 py-3.5 rounded-2xl text-sm sm:text-base font-bold text-white bg-gradient-to-r from-geo-main via-eco-main to-hist-main shadow-md hover:opacity-95 transition transform hover:-translate-y-0.5">
+          ✓ Koreksi Semua Jawaban &amp; Lihat Pembahasan
+        </button>
+      </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- TAB 4: KUNCI JAWABAN & PEMBAHASAN LENGKAP                             -->
+    <!-- ===================================================================== -->
+    <div id="view-kunci" class="hidden space-y-6">
+      <div class="bg-white rounded-3xl border-2 border-amber-200 p-5 sm:p-6 shadow-2xs">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-100 pb-4">
+          <div>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-hist-dark">Ringkasan Kunci &amp; Pembahasan</span>
+            <h2 class="font-display text-xl sm:text-2xl font-bold text-slate-900 mt-1">🔑 Kunci Jawaban Lengkap 40 Soal Prediksi ASAS IPS</h2>
+            <p class="text-xs sm:text-sm text-slate-600 mt-0.5">Gunakan halaman ini untuk mengulang hafalan cepat dan memahami alasan di balik setiap jawaban.</p>
+          </div>
+          <button onclick="window.print()" class="no-print px-4 py-2 rounded-xl bg-slate-900 text-white text-xs font-bold hover:bg-slate-800 transition self-start">
+            🖨️ Cetak / Simpan PDF
+          </button>
+        </div>
+
+        <div id="full-key-container" class="mt-5 space-y-6">
+          <!-- Diisi via JS -->
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- FOOTER DENGAN TOMBOL DUKUNGAN -->
+  <footer class="bg-white border-t border-sky-100 mt-10 no-print">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="text-center sm:text-left">
+        <p class="font-display font-bold text-slate-800 text-sm">
+          Sinau IPS Kelas VII — Persiapan ASAS Gasal Tahun Ajaran 2026/2027
+        </p>
+        <p class="text-xs text-slate-500 mt-0.5">
+          Disusun lengkap sesuai Kisi-Kisi ASAS Gasal IPS SMP Kurikulum Merdeka • Semoga sukses ujiannya besok!
+        </p>
+      </div>
+
+      <a href="https://sociabuzz.com/nipp21" target="_blank" rel="noopener noreferrer"
+         class="inline-flex items-center gap-2 px-4 py-2 rounded-full text-xs font-bold text-amber-900 bg-amber-100 hover:bg-amber-200 border border-amber-300 transition">
+        <span>☕ Traktir Kopi / Beri Dukungan</span>
+        <span class="underline">sociabuzz.com/nipp21</span>
+      </a>
+    </div>
+  </footer>
+
+  <!-- MODAL NOTIFIKASI KUSTOM (PENGGANTI ALERT) -->
+  <div id="custom-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/40 backdrop-blur-xs p-4 no-print">
+    <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-xl border border-slate-100 text-center space-y-4">
+      <div class="w-12 h-12 rounded-2xl bg-emerald-100 text-emerald-600 mx-auto flex items-center justify-center text-2xl font-bold">
+        🎓
+      </div>
+      <h3 id="modal-title" class="font-display text-xl font-bold text-slate-900">Hasil Simulasi</h3>
+      <p id="modal-body" class="text-sm text-slate-600 leading-relaxed"></p>
+      <button onclick="closeModal()" class="w-full py-2.5 rounded-xl bg-slate-900 text-white font-bold text-sm hover:bg-slate-800 transition">
+        Lihat Pembahasan Lengkap
+      </button>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DATA EXPLORER INTERAKTIF (LINI MASA PRAAKSARA & KARTU CEPAT)
+    // =========================================================================
+    const erasData = [
+      {
+        id: 'paleo',
+        title: '1. Paleolitikum',
+        sub: 'Zaman Batu Tua',
+        hunian: 'Berpindah-pindah (Nomaden) mengikuti gerak hewan buruan & dekat sungai/sumber air.',
+        ekonomi: 'Food Gathering tingkat awal (berburu hewan dan mengumpulkan umbi/buah liar).',
+        artefak: 'Kapak Perimbas, Kapak Genggam, dan Alat Serpih (Flakes) yang masih sangat kasar.'
+      },
+      {
+        id: 'meso',
+        title: '2. Mesolitikum',
+        sub: 'Zaman Batu Tengah',
+        hunian: 'Semi-menetap di gua-gua payung (Abris Sous Roche) dan tepi pantai.',
+        ekonomi: 'Food Gathering tingkat lanjut (menangkap kerang laut, ikan, dan berburu).',
+        artefak: 'Kjokkenmoddinger (tumpukan sampah kulit kerang fosil) dan Kapak Sumatra (Pebble).'
+      },
+      {
+        id: 'neo',
+        title: '3. Neolitikum',
+        sub: 'Zaman Batu Muda',
+        hunian: 'Menetap (Sedenter) membentuk perkampungan awal dan mulai mengenal gotong royong.',
+        ekonomi: 'Revolusi ke Food Producing (bercocok tanam, berladang, dan beternak hewan).',
+        artefak: 'Kapak Persegi (jalur barat Indonesia) dan Kapak Lonjong (jalur timur Indonesia) yang diasah halus.'
+      },
+      {
+        id: 'mega',
+        title: '4. Megalitikum',
+        sub: 'Zaman Batu Besar',
+        hunian: 'Menetap dengan sistem kepercayaan animisme & dinamisme yang berkembang kuat.',
+        ekonomi: 'Pertanian menetap dengan pembagian kerja sosial yang lebih teratur.',
+        artefak: 'Menhir (tugu pemujaan), Dolmen (meja batu sesaji), Sarkofagus (peti kubur lesung batu), Waruga (kubur batu Minahasa), Punden Berundak.'
+      },
+      {
+        id: 'logam',
+        title: '5. Perundagian',
+        sub: 'Zaman Logam',
+        hunian: 'Perkampungan teratur dengan golongan ahli (undagi) yang terampil mengecor logam.',
+        ekonomi: 'Pertanian maju, kerajinan logam, dan perdagangan barter antarpulau.',
+        artefak: 'Nekara (genderang perunggu upacara panggil hujan), Moko (mas kawin di Alor), Kapak Corong, dan Bejana Perunggu.'
+      }
+    ];
+
+    function renderEraExplorer() {
+      const btnContainer = document.getElementById('era-buttons');
+      btnContainer.innerHTML = erasData.map((era, idx) => `
+        <button onclick="selectEra(${idx})" id="era-btn-${idx}"
+          class="p-3 rounded-2xl border text-left transition ${idx === 0 ? 'bg-hist-main text-white border-hist-main shadow-xs' : 'bg-slate-50 text-slate-800 border-slate-200 hover:bg-amber-50'}">
+          <span class="font-display font-bold text-xs sm:text-sm block">${era.title}</span>
+          <span class="text-[11px] opacity-85">${era.sub}</span>
+        </button>
+      `).join('');
+      selectEra(0);
+    }
+
+    function selectEra(idx) {
+      erasData.forEach((_, i) => {
+        const btn = document.getElementById(`era-btn-${i}`);
+        if (i === idx) {
+          btn.className = 'p-3 rounded-2xl border text-left transition bg-hist-main text-white border-hist-main shadow-xs';
+        } else {
+          btn.className = 'p-3 rounded-2xl border text-left transition bg-slate-50 text-slate-800 border-slate-200 hover:bg-amber-50';
+        }
+      });
+
+      const era = erasData[idx];
+      document.getElementById('era-detail-card').innerHTML = `
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b border-amber-200 pb-2.5">
+          <h3 class="font-display text-lg font-bold text-hist-dark">${era.title} (${era.sub})</h3>
+          <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-white text-hist-dark border border-amber-200">Periode Arkeologi</span>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 mt-3 text-xs sm:text-sm">
+          <div class="bg-white p-3.5 rounded-xl border border-amber-100">
+            <strong class="text-hist-dark block mb-1">🏕️ Pola Tempat Tinggal</strong>
+            <p class="text-slate-700">${era.hunian}</p>
+          </div>
+          <div class="bg-white p-3.5 rounded-xl border border-amber-100">
+            <strong class="text-eco-dark block mb-1">🌾 Cara Memenuhi Kebutuhan</strong>
+            <p class="text-slate-700">${era.ekonomi}</p>
+          </div>
+          <div class="bg-white p-3.5 rounded-xl border border-amber-100">
+            <strong class="text-geo-dark block mb-1">🪨 Peninggalan Artefak Utama</strong>
+            <p class="text-slate-700">${era.artefak}</p>
+          </div>
+        </div>
+      `;
+    }
+
+    const quickCardsData = [
+      { tag: 'Peta', front: 'Simbol Titik vs Garis vs Area', back: 'Titik = lokasi spesifik (sekolah, gunung); Garis = jalan, sungai, batas wilayah; Area = danau, hutan, lapangan.' },
+      { tag: 'Interaksi Sosial', front: 'Imitasi vs Identifikasi', back: 'Imitasi = meniru sebagian gaya orang lain sementara; Identifikasi = keinginan menjadi sama persis secara mendalam dengan idola.' },
+      { tag: 'Interaksi Sosial', front: 'Simpati vs Empati', back: 'Simpati = ikut merasakan perasaan orang lain; Empati = simpati mendalam yang disertai tindakan nyata menolong.' },
+      { tag: 'Budaya', front: 'Akulturasi: Musik Keroncong', back: 'Perpaduan budaya musik Portugis dan Nusantara yang melahirkan musik keroncong tanpa menghilangkan unsur budaya lokal.' },
+      { tag: 'Sejarah', front: 'Kapak Persegi & Kapak Lonjong', back: 'Bukti migrasi bangsa Proto Melayu dari Asia daratan (Yunnan) melalui jalur barat (persegi) dan jalur timur (lonjong).' },
+      { tag: 'SDGs', front: 'Panel Surya & Mangrove', back: 'Panel surya menghemat SDA fosil tak terbarukan; reboisasi mangrove mencegah abrasi pantai secara berkelanjutan.' }
+    ];
+
+    const quickFlipState = {};
+    function renderQuickCards() {
+      const container = document.getElementById('quick-cards-grid');
+      container.innerHTML = quickCardsData.map((item, idx) => `
+        <button onclick="flipQuickCard(${idx})" id="qcard-${idx}"
+          class="text-left p-4 rounded-2xl border-2 border-sky-200 bg-sky-50/50 hover:bg-sky-100/70 transition min-h-[115px] flex flex-col justify-between">
+          <div class="flex items-center justify-between w-full">
+            <span class="px-2 py-0.5 rounded text-[10px] font-bold bg-white text-geo-dark border border-sky-200">${item.tag}</span>
+            <span class="text-xs text-slate-400">Klik balik ↻</span>
+          </div>
+          <p class="font-bold text-sm text-slate-900 mt-2" id="qcard-text-${idx}">${item.front}</p>
+        </button>
+      `).join('');
+    }
+
+    function flipQuickCard(idx) {
+      quickFlipState[idx] = !quickFlipState[idx];
+      const card = document.getElementById(`qcard-${idx}`);
+      const text = document.getElementById(`qcard-text-${idx}`);
+      if (quickFlipState[idx]) {
+        card.className = 'text-left p-4 rounded-2xl border-2 border-emerald-300 bg-emerald-50 transition min-h-[115px] flex flex-col justify-between';
+        text.textContent = quickCardsData[idx].back;
+        text.className = 'text-xs sm:text-sm text-slate-800 mt-2 leading-relaxed';
+      } else {
+        card.className = 'text-left p-4 rounded-2xl border-2 border-sky-200 bg-sky-50/50 hover:bg-sky-100/70 transition min-h-[115px] flex flex-col justify-between';
+        text.textContent = quickCardsData[idx].front;
+        text.className = 'font-bold text-sm text-slate-900 mt-2';
+      }
+    }
+
+    // =========================================================================
+    // 2. BANK SOAL PREDIKSI ASAS GASAL IPS KELAS VII (40 SOAL SESUAI KISI-KISI)
+    // =========================================================================
+    const pgQuestions = [
+      {
+        no: 1, topik: 'Peran & Fungsi Keluarga (C2)',
+        q: 'Perhatikan pernyataan-pernyataan berikut ini:\n(1) Ayah dan ibu bekerja mencari nafkah untuk memenuhi kebutuhan pangan dan biaya sekolah anak.\n(2) Orang tua mengajarkan tata krama berbicara sopan kepada orang yang lebih tua.\n(3) Keluarga menjadi tempat berlindung yang memberikan rasa aman dan kasih sayang.\n(4) Masyarakat membentuk karang taruna untuk mengadakan lomba desa.\nPernyataan yang menunjukkan fungsi keluarga ditunjukkan oleh nomor ....',
+        opts: [
+          'A. (1), (2), dan (3)',
+          'B. (1), (2), dan (4)',
+          'C. (1), (3), dan (4)',
+          'D. (2), (3), dan (4)'
+        ],
+        ans: 0,
+        exp: 'Pernyataan (1) merupakan fungsi ekonomi, (2) fungsi sosialisasi, dan (3) fungsi proteksi serta afeksi keluarga. Sementara (4) adalah fungsi organisasi masyarakat.'
+      },
+      {
+        no: 2, topik: 'Letak Geografis & Pariwisata (C4 HOTS)',
+        q: '(HOTS) Letak geografis Indonesia yang berada di posisi silang antara Benua Asia dan Benua Australia serta Samudra Hindia dan Samudra Pasifik menjadikan wilayah Indonesia kaya keindahan laut dan mudah dijangkau jalur transportasi internasional. Banyak wisatawan mancanegara berkunjung sehingga warga pesisir membuka usaha homestay, penyewaan alat selam, dan kuliner khas. Hubungan paling tepat antara ilustrasi tersebut dengan kondisi ekonomi masyarakat adalah ....',
+        opts: [
+          'A. Letak geografis strategis mendorong sektor pariwisata yang menciptakan lapangan kerja dan meningkatkan pendapatan masyarakat',
+          'B. Kedatangan wisatawan asing menyebabkan masyarakat pesisir meninggalkan seluruh kegiatan ekonomi lokal',
+          'C. Letak silang Indonesia membuat wilayah perairan Indonesia tertutup dari pelayaran dunia',
+          'D. Sektor pariwisata hanya menguntungkan perusahaan asing tanpa berdampak pada usaha warga setempat'
+        ],
+        ans: 0,
+        exp: 'Posisi silang strategis Indonesia mempermudah akses wisata internasional sehingga menggerakkan UMKM lokal (penginapan, kuliner, jasa wisata) dan meningkatkan pendapatan warga.'
+      },
+      {
+        no: 3, topik: 'Letak Geologis & Abu Vulkanik (C3)',
+        q: 'Beberapa bulan setelah terjadi erupsi gunung berapi, lahan pertanian di sekitar lereng gunung yang sebelumnya tertutup endapan abu vulkanik justru tumbuh sangat subur dan menghasilkan panen sayuran yang melimpah. Manfaat utama endapan abu vulkanik bagi kegiatan pertanian adalah ....',
+        opts: [
+          'A. Mengeraskan struktur tanah agar tidak dapat menyerap air hujan',
+          'B. Memperkaya kandungan unsur hara dan mineral alami yang menyuburkan tanah',
+          'C. Membunuh seluruh mikroorganisme penyubur di dalam lapisan tanah',
+          'D. Mengubah lahan pertanian menjadi gurun pasir yang tandus'
+        ],
+        ans: 1,
+        exp: 'Endapan abu vulkanik hasil aktivitas gunung berapi mengandung berbagai mineral dan unsur hara yang secara alami meremajakan serta menyuburkan tanah pertanian.'
+      },
+      {
+        no: 4, topik: 'Simbol-Simbol Peta (C3)',
+        q: 'Kelompok belajar kelas VII mendapat tugas membuat peta lingkungan sekolah yang memuat letak ruang kelas, kantor guru, lapangan upacara, dan jalan setapak. Langkah paling tepat dalam menggunakan komponen peta agar informasi lokasi tersebut mudah dipahami pembaca adalah ....',
+        opts: [
+          'A. Menggambar semua ruangan dengan ukuran acak tanpa menggunakan skala dan arah mata angin',
+          'B. Menggunakan simbol titik untuk ruang/gedung, simbol area untuk lapangan, simbol garis untuk jalan, serta melengkapinya dengan legenda',
+          'C. Menulis seluruh penjelasan ruangan dalam paragraf panjang tanpa simbol apa pun',
+          'D. Menghilangkan judul peta dan legenda agar tampilan gambar terlihat polos'
+        ],
+        ans: 1,
+        exp: 'Penggunaan simbol titik (gedung/ruangan), simbol area (lapangan), simbol garis (jalan), dan legenda (keterangan simbol) membuat informasi peta terbaca jelas dan akurat.'
+      },
+      {
+        no: 5, topik: 'Musim & Pola Tanam Petani (C4 HOTS)',
+        q: '(HOTS) Pak Budi adalah petani di Kabupaten Sleman. Pada bulan November hingga Maret ia menanam padi di sawahnya, namun memasuki bulan Mei hingga September ia mengganti tanamannya menjadi jagung dan kacang tanah. Analisis yang paling tepat mengenai hubungan antara pergantian musim dan pilihan tanaman Pak Budi adalah ....',
+        opts: [
+          'A. Pada musim hujan ketersediaan air melimpah sehingga cocok untuk padi, sedangkan pada musim kemarau air terbatas sehingga dipilih palawija yang hemat air',
+          'B. Tanaman jagung hanya bisa hidup apabila terendam air banjir terus-menerus',
+          'C. Padi tidak membutuhkan air sama sekali sehingga ditanam saat puncak musim kemarau',
+          'D. Pergantian jenis tanaman tidak dipengaruhi oleh curah hujan maupun ketersediaan air irigasi'
+        ],
+        ans: 0,
+        exp: 'Musim hujan menyediakan pasokan air melimpah bagi tanaman padi yang butuh banyak air, sedangkan musim kemarau ketersediaan air berkurang sehingga petani beralih ke palawija (jagung, kacang tanah).'
+      },
+      {
+        no: 6, topik: 'Agen Sosialisasi (C3)',
+        q: 'Rafi yang duduk di bangku kelas VII SMP mulai mengubah gaya bicaranya mengikuti istilah gaul yang sering dipakai teman-teman satu geng bermainnya di lingkungan rumah, bahkan ia ikut menyukai hobi bermain skateboard bersama mereka. Agen sosialisasi yang paling berperan dalam perubahan perilaku Rafi adalah ....',
+        opts: [
+          'A. Keluarga inti',
+          'B. Teman sebaya (peer group)',
+          'C. Lembaga peradilan',
+          'D. Lingkungan kerja formal'
+        ],
+        ans: 1,
+        exp: 'Pada masa remaja, teman sebaya (peer group) menjadi agen sosialisasi yang sangat berpengaruh terhadap gaya bahasa, selera hobi, dan perilaku pergaulan.'
+      },
+      {
+        no: 7, topik: 'Interaksi Desa dan Kota (C3)',
+        q: 'Perhatikan pernyataan-pernyataan tentang interaksi wilayah desa dan kota berikut:\n(1) Terpenuhinya kebutuhan bahan pangan (beras, sayur, buah) bagi penduduk kota.\n(2) Masuknya teknologi pertanian modern dan informasi pendidikan ke wilayah pedesaan.\n(3) Meningkatnya pendapatan petani desa karena hasil panen terserap pasar perkotaan.\n(4) Munculnya permukiman kumuh di bantaran sungai perkotaan.\nKelompok dampak positif interaksi antarruang desa dan kota ditunjukkan oleh nomor ....',
+        opts: [
+          'A. (1), (2), dan (3)',
+          'B. (1), (2), dan (4)',
+          'C. (1), (3), dan (4)',
+          'D. (2), (3), dan (4)'
+        ],
+        ans: 0,
+        exp: 'Pernyataan (1), (2), dan (3) merupakan dampak positif timbal balik antara desa dan kota, sedangkan (4) merupakan dampak negatif urbanisasi tak terkendali.'
+      },
+      {
+        no: 8, topik: 'Fosil & Pembagian Masa Praaksara (C4 HOTS)',
+        q: '(HOTS) Para arkeolog menemukan fosil manusia purba jenis Pithecanthropus erectus di lapisan tanah Pleistosen Lembah Sungai Bengawan Solo bersama alat-alat batu yang permukaannya masih sangat kasar dan belum diasah. Berdasarkan temuan fosil dan alat tersebut, dapat disimpulkan bahwa kehidupan manusia pada masa itu berada pada periode ....',
+        opts: [
+          'A. Paleolitikum (Zaman Batu Tua) dengan pola hidup nomaden dan mengumpulkan makanan (food gathering)',
+          'B. Neolitikum (Zaman Batu Muda) yang sudah mengenal teknologi pengecoran logam perunggu',
+          'C. Zaman Sejarah karena manusia purba tersebut sudah meninggalkan prasasti bertulis',
+          'D. Masa Perundagian dengan sistem pertanian irigasi modern'
+        ],
+        ans: 0,
+        exp: 'Fosil Pithecanthropus erectus pada kala Pleistosen dengan alat batu kasar menunjukkan masa Paleolitikum (Batu Tua), saat manusia hidup nomaden dan berburu-meramu.'
+      },
+      {
+        no: 9, topik: 'Peninggalan Artefak & Kehidupan Purba (C3)',
+        q: 'Di sepanjang pesisir pantai timur Sumatra ditemukan tumpukan sampah dapur berupa kulit kerang dan siput yang sudah membatu setinggi beberapa meter (kjokkenmoddinger) beserta kapak genggam Sumatra (pebble). Temuan artefak tersebut menunjukkan bahwa manusia purba pada masa Mesolitikum ....',
+        opts: [
+          'A. Sudah menetap sementara di tepi pantai dan menggantungkan hidup dari mencari kerang serta hasil laut',
+          'B. Sudah membangun candi-candi besar dari batu andesit',
+          'C. Telah mengenal perdagangan ekspor-impor menggunakan kapal uap',
+          'D. Hidup sepenuhnya di puncak gunung bersalju dan tidak mengenal hasil laut'
+        ],
+        ans: 0,
+        exp: 'Kjokkenmoddinger adalah bukti bahwa manusia masa Mesolitikum tinggal semi-menetap di tepi pantai dengan mata pencaharian utama mengumpulkan kerang dan ikan.'
+      },
+      {
+        no: 10, topik: 'Artefak Zaman Logam (C2)',
+        q: 'Salah satu peninggalan bersejarah dari zaman logam (perundagian) di Indonesia berbentuk seperti genderang besar berpinggang di bagian tengahnya dengan hiasan pola geometris dan katak pada bidang pukulnya (contohnya Nekara Pejeng di Bali). Fungsi utama artefak nekara tersebut bagi masyarakat pada masa itu adalah ....',
+        opts: [
+          'A. Sebagai peralatan memasak nasi sehari-hari di dapur',
+          'B. Sebagai sarana upacara ritual pemujaan roh leluhur dan upacara memanggil hujan',
+          'C. Sebagai alat tulis untuk mencatat transaksi pajak kerajaan',
+          'D. Sebagai roda pedati pengangkut hasil tambang batu bara'
+        ],
+        ans: 1,
+        exp: 'Nekara perunggu berfungsi sebagai benda sakral dalam upacara adat, pemujaan arwah leluhur, genderang perang, serta upacara ritual memanggil hujan.'
+      },
+      {
+        no: 11, topik: 'Identifikasi Zaman dari Artefak (C3)',
+        q: 'Dalam sebuah penggalian arkeologi ditemukan kapak batu yang seluruh permukaannya telah diasah sangat halus dan simetris (kapak persegi), tembikar gerabah berhias sederhana, serta perhiasan gelang dari batu. Berdasarkan ciri kehalusan artefak tersebut, peninggalan itu berasal dari zaman ....',
+        opts: [
+          'A. Paleolitikum',
+          'B. Mesolitikum',
+          'C. Neolitikum',
+          'D. Paleozoikum'
+        ],
+        ans: 2,
+        exp: 'Ciri utama alat batu zaman Neolitikum (Batu Muda) adalah teknik pengerjaannya yang sudah diasah halus (seperti kapak persegi dan kapak lonjong) serta munculnya gerabah.'
+      },
+      {
+        no: 12, topik: 'Peninggalan Megalitikum & Fungsinya (C2)',
+        q: 'Pada masa Megalitikum, masyarakat mendirikan sebuah tugu batu tunggal yang ditegakkan secara vertikal di atas tanah pada tempat-tempat yang dianggap keramat. Nama peninggalan megalitikum beserta fungsinya yang tepat adalah ....',
+        opts: [
+          'A. Dolmen, berfungsi sebagai peti kubur mayat dari kayu jati',
+          'B. Menhir, berfungsi sebagai tanda peringatan dan sarana pemujaan arwah nenek moyang',
+          'C. Sarkofagus, berfungsi sebagai meja makan kepala suku',
+          'D. Waruga, berfungsi sebagai alat menumbuk biji-bijian'
+        ],
+        ans: 1,
+        exp: 'Menhir adalah tugu batu besar yang didirikan tegak sebagai simbol penghormatan dan media pemujaan roh nenek moyang pada masa Megalitikum.'
+      },
+      {
+        no: 13, topik: 'Interaksi Manusia dengan Alam (C3)',
+        q: 'Pertumbuhan jumlah penduduk di perkotaan menyebabkan penggunaan kendaraan bermotor berbahan bakar fosil meningkat pesat setiap hari, sehingga langit kota sering tertutup kabut asap dan kualitas udara menurun. Bentuk interaksi antara manusia dengan alam yang terjadi pada ilustrasi tersebut adalah ....',
+        opts: [
+          'A. Aktivitas transportasi manusia yang menimbulkan dampak negatif berupa pencemaran udara',
+          'B. Alam menyesuaikan diri sepenuhnya terhadap teknologi mesin tanpa perubahan lingkungan',
+          'C. Upaya pelestarian hutan kota oleh pengendara kendaraan bermotor',
+          'D. Pemanfaatan energi terbarukan yang bebas emisi karbon'
+        ],
+        ans: 0,
+        exp: 'Penggunaan kendaraan bermotor secara masif merupakan aktivitas manusia yang melepaskan gas buang berbahaya sehingga mencemari lingkungan udara.'
+      },
+      {
+        no: 14, topik: 'Pencemaran Lingkungan (C3)',
+        q: 'Kebiasaan sebagian warga membuang sampah rumah tangga dan kemasan plastik ke aliran sungai menyebabkan dasar sungai mendangkal serta saluran air tersumbat. Dampak langsung yang paling sering terjadi saat curah hujan tinggi akibat perilaku tersebut adalah ....',
+        opts: [
+          'A. Air sungai menjadi semakin jernih dan layak diminum langsung',
+          'B. Terjadinya banjir luapan air sungai ke permukiman warga dan rusaknya ekosistem air',
+          'C. Populasi ikan air tawar berkembang biak dua kali lebih cepat',
+          'D. Suhu udara di sekitar sungai menjadi sejuk dan bebas bau'
+        ],
+        ans: 1,
+        exp: 'Sampah yang menyumbat aliran sungai menghambat daya tampung air hujan sehingga memicu banjir serta mencemari ekosistem perairan.'
+      },
+      {
+        no: 15, topik: 'Kebakaran Hutan & Solusinya (C3)',
+        q: 'Setiap musim kemarau panjang, beberapa wilayah lahan gambut dan hutan rawan mengalami kebakaran akibat pembukaan lahan dengan cara membakar, sehingga menimbulkan kabut asap pekat yang mengganggu kesehatan pernapasan. Tindakan paling tepat untuk mencegah dan mengurangi dampak kebakaran hutan tersebut adalah ....',
+        opts: [
+          'A. Melarang pembukaan lahan dengan cara membakar, membuat sekat bakar, dan melakukan reboisasi hutan',
+          'B. Membiarkan api padam sendiri tanpa melakukan pemantauan titik api',
+          'C. Menebang seluruh pohon di sekitar hutan agar tidak ada kayu yang terbakar',
+          'D. Mengeringkan seluruh lahan gambut agar mudah ditanami perkebunan'
+        ],
+        ans: 0,
+        exp: 'Pencegahan kebakaran hutan dilakukan dengan melarang pembakaran lahan (zero burning), membuat sekat bakar (kanal air), patroli rutin, serta penghijauan kembali.'
+      },
+      {
+        no: 16, topik: 'Bentuk Interaksi Sosial saat Banjir (C3)',
+        q: 'Ketika banjir bandang melanda sebuah kecamatan, para siswa OSIS bersama warga sekitar bahu-membahu mendirikan dapur umum, mengumpulkan pakaian layak pakai, dan menyalurkan logistik kepada para pengungsi. Bentuk interaksi sosial asosiatif yang tampak pada peristiwa tersebut adalah ....',
+        opts: [
+          'A. Kerja sama (gotong royong)',
+          'B. Kontravensi',
+          'C. Persaingan (kompetisi)',
+          'D. Pertentangan (konflik)'
+        ],
+        ans: 0,
+        exp: 'Usaha bersama antarindividu dan kelompok untuk meringankan beban korban bencana merupakan wujud kerja sama (cooperation) dalam interaksi sosial asosiatif.'
+      },
+      {
+        no: 17, topik: 'Dampak Positif Media Sosial (C3)',
+        q: 'Siswa kelas VII memanfaatkan grup diskusi daring dan platform video edukasi di media sosial untuk bertukar catatan pelajaran, berdiskusi memecahkan soal IPS, dan mencari referensi tugas kelompok. Ilustrasi tersebut menunjukkan dampak positif interaksi sosial melalui media sosial dalam bidang ....',
+        opts: [
+          'A. Mempermudah akses sumber belajar dan mempercepat kolaborasi akademik antarpeserta didik',
+          'B. Menggantikan seluruh peran guru dan sekolah secara permanen',
+          'C. Membuat siswa malas membaca buku dan menunda pekerjaan rumah',
+          'D. Menyebarkan informasi pribadi siswa ke ruang publik'
+        ],
+        ans: 0,
+        exp: 'Media sosial yang digunakan secara bijak mendukung kegiatan belajar melalui kemudahan berbagi materi, diskusi kelompok jarak jauh, dan akses sumber pengetahuan.'
+      },
+      {
+        no: 18, topik: 'Faktor Interaksi Sosial (C4 HOTS)',
+        q: '(HOTS) Seorang pelajar sangat mengagumi seorang ilmuwan muda Indonesia. Ia tidak sekadar meniru cara berpakaian sang ilmuwan, tetapi juga meniru disiplin waktu belajarnya, pola pikir kritisnya, hingga tekadnya untuk menjadi peneliti sains di masa depan. Faktor pendorong interaksi sosial yang memengaruhi perilaku pelajar tersebut adalah ....',
+        opts: [
+          'A. Identifikasi, karena adanya keinginan mendalam untuk menyamakan karakter dan pola hidup dengan tokoh idola',
+          'B. Imitasi, karena hanya meniru gaya rambut secara sesaat tanpa perubahan sikap',
+          'C. Kontravensi, karena menolak seluruh gagasan yang disampaikan tokoh tersebut',
+          'D. Akomodasi, karena berusaha mendamaikan dua kelompok yang bertikai'
+        ],
+        ans: 0,
+        exp: 'Identifikasi bersifat lebih mendalam daripada imitasi karena mendorong seseorang menjadikan tokoh idola sebagai panutan nilai, pola pikir, dan kepribadian.'
+      },
+      {
+        no: 19, topik: 'Asal-Usul Nenek Moyang & Kapak Batu (C3)',
+        q: 'Penemuan artefak kapak persegi di wilayah Sumatra, Jawa, dan Kalimantan serta kapak lonjong di Sulawesi, Maluku, dan Papua memiliki kesamaan bentuk dan teknologi pembuatan dengan kapak batu yang ditemukan di wilayah Yunnan (Tiongkok Selatan) dan Asia Tenggara daratan. Hal ini membuktikan bahwa ....',
+        opts: [
+          'A. Terdapat keterkaitan sejarah dan jalur migrasi kebudayaan antara wilayah Asia daratan dengan kepulauan Indonesia',
+          'B. Masyarakat Asia daratan mengimpor seluruh peralatan batunya dari Pulau Papua',
+          'C. Tidak pernah terjadi perpindahan penduduk dari Asia daratan ke Nusantara pada masa praaksara',
+          'D. Kapak persegi dan kapak lonjong dibuat pada zaman penjajahan Eropa'
+        ],
+        ans: 0,
+        exp: 'Kesamaan artefak kapak persegi dan kapak lonjong antara Asia daratan (Yunnan) dan Nusantara menjadi bukti arkeologis migrasi leluhur bangsa Indonesia.'
+      },
+      {
+        no: 20, topik: 'Bukti Genetika & Teori Asal-Usul (C2)',
+        q: 'Penelitian ilmu genetika modern (analisis DNA) pada populasi penduduk di berbagai pulau di Indonesia menunjukkan adanya kesamaan penanda genetik dengan penduduk asli di Pulau Taiwan yang juga menuturkan rumpun bahasa Austronesia. Bukti ilmiah tersebut mendukung kebenaran ....',
+        opts: [
+          'A. Teori Out of Taiwan',
+          'B. Teori Out of Europe',
+          'C. Teori Yunan Kuno',
+          'D. Teori Kolonialisme Maritim'
+        ],
+        ans: 0,
+        exp: 'Teori Out of Taiwan didukung oleh bukti linguistik (rumpun bahasa Austronesia) dan bukti penelitian genetika yang menunjukkan keterkaitan leluhur masyarakat Nusantara dengan penduduk di Taiwan.'
+      },
+      {
+        no: 21, topik: 'Persebaran Kapak Persegi & Migrasi (C4 HOTS)',
+        q: '(HOTS) Peta persebaran kapak persegi di Indonesia menunjukkan jejak penemuan yang berurutan mulai dari Semenanjung Malaya, Pulau Sumatra, Jawa, Bali, hingga Nusa Tenggara. Analisis keterkaitan antara persebaran artefak tersebut dengan proses migrasi nenek moyang Indonesia adalah ....',
+        opts: [
+          'A. Persebaran kapak persegi menandai jalur migrasi gelombang pertama bangsa Proto Melayu yang masuk ke Nusantara melalui jalur barat',
+          'B. Bangsa Proto Melayu hanya menetap di Pulau Papua dan tidak pernah singgah di Sumatra maupun Jawa',
+          'C. Kapak persegi dibawa oleh pedagang Eropa saat mencari rempah-rempah di Maluku',
+          'D. Migrasi nenek moyang berlangsung dari arah selatan Australia menuju daratan Asia'
+        ],
+        ans: 0,
+        exp: 'Jalur penyebaran kapak persegi (Semenanjung Malaya – Sumatra – Jawa – Bali – Nusa Tenggara) merupakan bukti rute migrasi jalur barat bangsa Proto Melayu dari Yunnan.'
+      },
+      {
+        no: 22, topik: 'Diaspora Indonesia (C2)',
+        q: 'Banyak warga diaspora Indonesia yang menetap di Belanda, Jepang, maupun Amerika Serikat tetap aktif mengajarkan bahasa Indonesia kepada anak-anak mereka, mengenakan batik pada acara resmi, serta membuka restoran masakan Nusantara sambil mematuhi hukum negara setempat. Peran penting diaspora pada ilustrasi tersebut adalah ....',
+        opts: [
+          'A. Mampu beradaptasi dengan lingkungan baru sekaligus mempertahankan dan mempromosikan identitas budaya Indonesia',
+          'B. Menghilangkan seluruh budaya asli Indonesia agar dianggap sebagai penduduk lokal',
+          'C. Menolak berinteraksi dengan masyarakat di negara tempat tinggalnya',
+          'D. Mengubah bahasa nasional negara setempat menjadi bahasa daerah'
+        ],
+        ans: 0,
+        exp: 'Diaspora Indonesia berperan menjaga akar identitas budaya Nusantara di luar negeri sekaligus beradaptasi harmonis di lingkungan global.'
+      },
+      {
+        no: 23, topik: 'Lampu Tenaga Surya & SDGs (C3)',
+        q: 'Pemerintah daerah mengganti ribuan lampu penerangan jalan umum konvensional menjadi lampu tenaga surya yang memanfaatkan panel penangkap sinar matahari. Kebijakan tersebut selaras dengan tujuan Pembangunan Berkelanjutan (SDGs) dalam hal ....',
+        opts: [
+          'A. Pemanfaatan energi bersih dan terbarukan untuk mengurangi ketergantungan pada energi fosil serta menekan emisi karbon',
+          'B. Peningkatan konsumsi batu bara dan minyak bumi secara besar-besaran',
+          'C. Penghapusan seluruh ruang terbuka hijau di kawasan perkotaan',
+          'D. Pemborosan anggaran energi listrik pada malam hari'
+        ],
+        ans: 0,
+        exp: 'Lampu tenaga surya memanfaatkan energi matahari terbarukan yang ramah lingkungan sehingga mendukung tujuan SDGs poin ke-7 (Energi Bersih dan Terjangkau).'
+      },
+      {
+        no: 24, topik: 'Kerusakan Hutan Mangrove & Solusinya (C3)',
+        q: 'Penebangan hutan mangrove di kawasan pesisir pantai untuk dijadikan tambak liar menyebabkan gelombang laut mengikis daratan (abrasi) dan hilangnya habitat kepiting serta ikan bakau. Upaya paling tepat untuk mengatasi masalah tersebut sesuai prinsip pembangunan berkelanjutan adalah ....',
+        opts: [
+          'A. Melakukan reboisasi penanaman kembali bibit mangrove bersama warga dan mengembangkannya sebagai ekowisata pesisir',
+          'B. Membangun tembok beton di seluruh garis pantai dengan menebang sisa pohon mangrove',
+          'C. Membiarkan abrasi berlangsung hingga permukiman pesisir tenggelam',
+          'D. Menjadikan kawasan bekas hutan mangrove sebagai tempat pembuangan akhir sampah plastik'
+        ],
+        ans: 0,
+        exp: 'Rehabilitasi/reboisasi mangrove memulihkan fungsi ekologis penahan abrasi sekaligus dapat dikelola sebagai ekowisata yang meningkatkan ekonomi warga secara berkelanjutan.'
+      },
+      {
+        no: 25, topik: 'Permintaan Hari Raya & Kelangkaan (C3)',
+        q: 'Menjelang perayaan hari raya besar keagamaan, permintaan masyarakat terhadap bahan pangan pokok seperti daging sapi, telur, dan cabai merah meningkat tajam dalam waktu singkat, sementara pasokan dari produsen terbatas. Dampak ekonomi yang terjadi di pasar akibat kondisi tersebut adalah ....',
+        opts: [
+          'A. Terjadinya kelangkaan barang di pasar yang memicu kenaikan harga barang (inflasi)',
+          'B. Harga seluruh bahan pokok turun drastis hingga gratis',
+          'C. Pedagang mengalami kelebihan stok barang sehingga membuangnya ke sungai',
+          'D. Masyarakat berhenti membeli kebutuhan pangan selama hari raya'
+        ],
+        ans: 0,
+        exp: 'Sesuai hukum ekonomi, ketika permintaan melonjak tajam sementara penawaran/pasokan terbatas, terjadi kelangkaan relatif yang mendorong kenaikan harga.'
+      }
+    ];
+
+    // --- BAGIAN B: MENJODOHKAN (NO 26 - 35 / KISI-KISI MENJODOHKAN NO 1 - 10) ---
+    const matchingQuestions = [
+      { no: 26, kisi: 'Menjodohkan 1', prompt: 'Simbol pada peta yang digunakan untuk menggambarkan kenampakan wilayah memiliki luasan tertentu seperti danau, rawa, hutan, atau sawah.', ans: 'Simbol Area (Luasan)' },
+      { no: 27, kisi: 'Menjodohkan 2', prompt: 'Wilayah dengan ciri kepadatan penduduk rendah, suasana masih alami, hubungan sosial kekeluargaan erat, dan mata pencaharian utama di bidang agraris/pertanian.', ans: 'Wilayah Pedesaan' },
+      { no: 28, kisi: 'Menjodohkan 3', prompt: 'Benda peninggalan zaman Megalitikum berupa meja batu besar berkaki menhir yang digunakan sebagai tempat meletakkan sesaji pemujaan roh leluhur.', ans: 'Dolmen' },
+      { no: 29, kisi: 'Menjodohkan 4', prompt: 'Alasan utama manusia purba masa berburu dan meramu memilih tinggal di gua payung (abris sous roche) dan tepi aliran sungai.', ans: 'Dekat Sumber Air & Terlindung Cuaca' },
+      { no: 30, kisi: 'Menjodohkan 5', prompt: 'Jenis pengolahan sampah organik (sisa sayuran dan dedaunan kering) dengan bantuan mikroorganisme agar berubah menjadi penyubur tanaman.', ans: 'Pengomposan (Kompos)' },
+      { no: 31, kisi: 'Menjodohkan 6', prompt: 'Bentuk interaksi sosial asosiatif berupa upaya meredakan pertentangan atau konflik antarpihak agar tercapai kestabilan (seperti mediasi dan kompromi).', ans: 'Akomodasi' },
+      { no: 32, kisi: 'Menjodohkan 7', prompt: 'Faktor pendorong interaksi sosial berupa kepedulian mendalam terhadap penderitaan orang lain yang diwujudkan dalam tindakan nyata memberi pertolongan.', ans: 'Empati' },
+      { no: 33, kisi: 'Menjodohkan 8', prompt: 'Bentuk interaksi sosial yang tercermin pada lahirnya musik keroncong sebagai perpaduan alat musik Portugis dan irama Nusantara tanpa menghilangkan ciri budaya asli.', ans: 'Akulturasi Budaya' },
+      { no: 34, kisi: 'Menjodohkan 9', prompt: 'Bangsa nenek moyang gelombang kedua dari Yunnan yang membawa kebudayaan logam (Dongson) ke Nusantara dan menjadi leluhur suku Jawa, Bugis, serta Minangkabau.', ans: 'Bangsa Deutero Melayu' },
+      { no: 35, kisi: 'Menjodohkan 10', prompt: 'Dampak positif penggunaan panel surya sebagai pembangkit listrik terhadap kelestarian sumber daya alam di bumi.', ans: 'Menghemat SDA Fosil Tak Terbarukan' }
+    ];
+
+    const matchingOptionsPool = [
+      'Simbol Area (Luasan)', 'Wilayah Pedesaan', 'Dolmen',
+      'Dekat Sumber Air & Terlindung Cuaca', 'Pengomposan (Kompos)',
+      'Akomodasi', 'Empati', 'Akulturasi Budaya',
+      'Bangsa Deutero Melayu', 'Menghemat SDA Fosil Tak Terbarukan'
+    ];
+
+    // --- BAGIAN C: URAIAN (NO 36 - 40 / KISI-KISI URAIAN NO 1 - 5) ---
+    const essayQuestions = [
+      {
+        no: 36, kisi: 'Uraian 1 (Peta)',
+        q: 'Kelompokmu diminta membuat peta lingkungan sekolah agar siswa baru mudah menemukan ruang kelas, perpustakaan, UKS, dan kantin. Jelaskan langkah-langkah penggunaan komponen peta yang tepat dalam pembuatan peta sekolah tersebut!',
+        key: '1) Menentukan judul peta secara jelas (misalnya "Peta Lingkungan SMP ..."); 2) Menggambar arah mata angin (orientasi) dengan arah Utara menghadap ke atas; 3) Menentukan skala perbandingan jarak agar tata letak gedung proporsional; 4) Menggunakan simbol peta yang tepat (simbol titik/bangunan untuk ruang kelas, perpustakaan, UKS; simbol garis untuk koridor/jalan; simbol area untuk lapangan); 5) Membuat kotak Legenda untuk menjelaskan arti setiap simbol dan warna.'
+      },
+      {
+        no: 37, kisi: 'Uraian 2 (Masa Praaksara)',
+        q: 'Pada zaman Neolitikum terjadi perubahan besar pola hidup manusia purba dari masa food gathering menuju masa food producing. Sebutkan dan jelaskan 4 (empat) ciri kehidupan manusia purba pada masa food producing!',
+        key: '1) Sudah mulai hidup menetap (sedenter) di suatu wilayah dan membangun tempat tinggal sederhana; 2) Memenuhi kebutuhan pangan dengan cara bercocok tanam (berladang/bersawah) dan beternak hewan; 3) Peralatan batu yang digunakan sudah diasah halus dan simetris (seperti kapak persegi dan kapak lonjong) serta mengenal pembuatan gerabah; 4) Mulai mengenal pembagian kerja dan hidup bergotong royong dalam kelompok masyarakat.'
+      },
+      {
+        no: 38, kisi: 'Uraian 3 (Interaksi Sosial)',
+        q: 'Bencana banjir merendam beberapa desa sehingga ratusan warga mengungsi. Melihat peristiwa tersebut, pengurus OSIS bersama para guru dan warga segera membentuk posko peduli bencana untuk mengumpulkan sumbangan dana, makanan, dan selimut. Sebutkan dan jelaskan bentuk-bentuk interaksi sosial yang terjadi pada peristiwa tersebut!',
+        key: '1) Kerja Sama (Cooperation): Pengurus OSIS, guru, dan warga bekerja sama menggalang dana dan mengelola posko bantuan untuk tujuan kemanusiaan bersama; 2) Simpati & Empati: Rasa iba terhadap korban banjir yang diwujudkan dalam tindakan nyata mengumpulkan dan menyalurkan bantuan logistik; 3) Akomodasi: Koordinasi pembagian bantuan secara adil kepada seluruh pengungsi agar tidak terjadi perselisihan.'
+      },
+      {
+        no: 39, kisi: 'Uraian 4 (Kelangkaan BBM - HOTS)',
+        q: '(HOTS) Di beberapa daerah sering terjadi antrean panjang kendaraan di SPBU akibat kelangkaan pasokan Bahan Bakar Minyak (BBM) bersubsidi. Berikan 3 (tiga) gagasan solusi yang efektif untuk mengatasi masalah kelangkaan BBM tersebut!',
+        key: '1) Menghemat penggunaan BBM dengan beralih menggunakan transportasi umum, bersepeda, atau berjalan kaki untuk jarak dekat; 2) Mengembangkan dan mempercepat transisi menuju energi alternatif terbarukan seperti kendaraan listrik, biodiesel, dan panel surya; 3) Memperbaiki sistem distribusi pasokan serta memperketat pengawasan penyaluran BBM bersubsidi agar tepat sasaran dan mencegah penimbunan.'
+      },
+      {
+        no: 40, kisi: 'Uraian 5 (Pembangunan Berkelanjutan - HOTS)',
+        q: '(HOTS) Sebuah kelurahan di kawasan padat penduduk menghadapi masalah menumpuknya sampah plastik kemasan yang mencemari selokan sekaligus rendahnya penghasilan ibu-ibu rumah tangga. Rancanglah sebuah ide program penanggulangan sampah yang selaras dengan prinsip pembangunan berkelanjutan sekaligus mampu meningkatkan kesejahteraan masyarakat sekitar!',
+        key: 'Ide Program: Mendirikan "Bank Sampah & Workshop Daur Ulang Kreatif Berbasis Warga". Langkah pelaksanaan: 1) Warga memilah sampah plastik dari rumah dan menabungnya di Bank Sampah untuk ditukar saldo tabungan atau sembako (meningkatkan ekonomi keluarga); 2) Pelatihan kerajinan daur ulang (upcycling) mengolah kemasan plastik bersih menjadi tas belanja, dompet, atau paving block ramah lingkungan untuk dijual melalui UMKM lokal; 3) Dampak berkelanjutan: lingkungan bersih bebas banjir, sampah plastik berkurang, dan kesejahteraan ekonomi warga meningkat.'
+      }
+    ];
+
+    // =========================================================================
+    // 3. RENDER SOAL, KOREKSI OTOMATIS & KUNCI PEMBAHASAN
+    // =========================================================================
+    let userPgAnswers = {};
+    let userMatchAnswers = {};
+    let userEssayAnswers = {};
+    let isExamSubmitted = false;
+
+    function renderExam() {
+      // Peta Navigasi 1 - 40
+      const navGrid = document.getElementById('question-nav-grid');
+      let navHtml = '';
+      for (let i = 1; i <= 40; i++) {
+        navHtml += `<a href="#soal-${i}" id="nav-box-${i}" class="h-8 rounded-lg border border-slate-200 bg-slate-50 hover:bg-sky-100 text-xs font-bold text-slate-700 flex items-center justify-center transition">${i}</a>`;
+      }
+      navGrid.innerHTML = navHtml;
+
+      // Render PG (1 - 25)
+      const pgContainer = document.getElementById('pg-container');
+      pgContainer.innerHTML = pgQuestions.map((item) => `
+        <div id="soal-${item.no}" class="scroll-mt-28 bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-geo-main text-white font-display font-bold text-sm">${item.no}</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-sky-50 text-geo-dark border border-sky-200">${item.topik}</span>
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-slate-800 leading-relaxed whitespace-pre-line">${item.q}</p>
+          <div class="mt-3.5 space-y-2">
+            ${item.opts.map((opt, idx) => `
+              <label id="pg-${item.no}-opt-${idx}" onclick="selectPg(${item.no}, ${idx})"
+                class="flex items-start gap-3 p-3 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition text-xs sm:text-sm text-slate-700">
+                <input type="radio" name="pg_${item.no}" class="mt-0.5 accent-sky-600" />
+                <span>${opt}</span>
+              </label>
+            `).join('')}
+          </div>
+          <div id="exp-pg-${item.no}" class="hidden mt-3 p-3.5 rounded-2xl bg-emerald-50 border border-emerald-200 text-xs sm:text-sm text-emerald-950">
+            <strong>Pembahasan:</strong> ${item.exp}
+          </div>
+        </div>
+      `).join('');
+
+      // Render Menjodohkan (26 - 35)
+      const shuffledPool = [...matchingOptionsPool].sort(() => Math.random() - 0.5);
+      const matchContainer = document.getElementById('matching-container');
+      matchContainer.innerHTML = matchingQuestions.map((item) => `
+        <div id="soal-${item.no}" class="scroll-mt-28 p-3.5 sm:p-4 rounded-2xl bg-slate-50/80 border border-slate-200 flex flex-col lg:flex-row lg:items-center justify-between gap-3">
+          <div class="flex items-start gap-3 flex-1">
+            <span class="w-7 h-7 rounded-lg bg-eco-main text-white font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">${item.no}</span>
+            <div>
+              <span class="inline-block px-2 py-0.5 rounded text-[10px] font-bold bg-emerald-100 text-eco-dark mb-1">${item.kisi}</span>
+              <p class="text-xs sm:text-sm text-slate-800 font-medium">${item.prompt}</p>
+              <p id="exp-match-${item.no}" class="hidden text-xs font-bold text-emerald-700 mt-1.5">✓ Kunci Jawaban: ${item.ans}</p>
+            </div>
+          </div>
+          <div class="w-full lg:w-72 shrink-0">
+            <select id="match-select-${item.no}" onchange="selectMatch(${item.no}, this.value)"
+              class="w-full px-3 py-2.5 rounded-xl bg-white border border-slate-300 text-xs sm:text-sm font-semibold text-slate-800 focus:outline-none focus:ring-2 focus:ring-eco-main">
+              <option value="">-- Pilih Pasangan Jawaban --</option>
+              ${shuffledPool.map(opt => `<option value="${opt}">${opt}</option>`).join('')}
+            </select>
+          </div>
+        </div>
+      `).join('');
+
+      // Render Uraian (36 - 40)
+      const essayContainer = document.getElementById('essay-container');
+      essayContainer.innerHTML = essayQuestions.map((item) => `
+        <div id="soal-${item.no}" class="scroll-mt-28 bg-white rounded-3xl border border-slate-200 p-4 sm:p-6 shadow-2xs">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-2.5">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-xl bg-hist-main text-white font-display font-bold text-sm">${item.no}</span>
+            <span class="px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-50 text-hist-dark border border-amber-200">${item.kisi}</span>
+          </div>
+          <p class="text-sm sm:text-base font-semibold text-slate-800 leading-relaxed">${item.q}</p>
+          <textarea id="essay-input-${item.no}" oninput="inputEssay(${item.no}, this.value)" rows="3"
+            placeholder="Tuliskan jawaban uraian kamu di sini sebagai latihan..."
+            class="w-full mt-3 p-3.5 rounded-2xl bg-slate-50 border border-slate-200 text-xs sm:text-sm text-slate-800 focus:outline-none focus:ring-2 focus:ring-hist-main focus:bg-white transition"></textarea>
+          <div class="mt-2 flex justify-end">
+            <button onclick="toggleEssayKey(${item.no})" class="text-xs font-bold text-hist-dark hover:underline">
+              👁️ Lihat / Sembunyikan Pedoman Jawaban
+            </button>
+          </div>
+          <div id="exp-essay-${item.no}" class="hidden mt-2.5 p-3.5 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-950">
+            <strong>Pedoman Jawaban:</strong> ${item.key}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function renderFullKeyTab() {
+      const letters = ['A', 'B', 'C', 'D'];
+      const container = document.getElementById('full-key-container');
+
+      const pgHtml = `
+        <div>
+          <h3 class="font-display text-lg font-bold text-geo-dark mb-3">A. Kunci &amp; Pembahasan Pilihan Ganda (Nomor 1 – 25)</h3>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+            ${pgQuestions.map(item => `
+              <div class="p-3.5 rounded-2xl bg-sky-50/50 border border-sky-100 text-xs">
+                <div class="flex items-center justify-between font-bold text-slate-900 mb-1">
+                  <span>Soal No. ${item.no} (${item.topik})</span>
+                  <span class="px-2 py-0.5 rounded bg-geo-main text-white">Kunci: ${letters[item.ans]}</span>
+                </div>
+                <p class="text-slate-700 leading-relaxed">${item.exp}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      const matchHtml = `
+        <div>
+          <h3 class="font-display text-lg font-bold text-eco-dark mb-3">B. Kunci Jawaban Menjodohkan (Nomor 26 – 35 / Kisi-kisi No. 1–10)</h3>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs">
+            ${matchingQuestions.map(item => `
+              <div class="p-3 rounded-xl bg-emerald-50/60 border border-emerald-200 flex items-center justify-between gap-2">
+                <span class="font-semibold text-slate-700">No. ${item.no} (${item.kisi})</span>
+                <strong class="text-eco-dark text-right">${item.ans}</strong>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      const essayHtml = `
+        <div>
+          <h3 class="font-display text-lg font-bold text-hist-dark mb-3">C. Pedoman Jawaban Uraian (Nomor 36 – 40 / Kisi-kisi No. 1–5)</h3>
+          <div class="space-y-3 text-xs sm:text-sm">
+            ${essayQuestions.map(item => `
+              <div class="p-4 rounded-2xl bg-amber-50/60 border border-amber-200">
+                <strong class="text-hist-dark block mb-1">No. ${item.no} — ${item.kisi}</strong>
+                <p class="text-slate-800 leading-relaxed">${item.key}</p>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      `;
+
+      container.innerHTML = pgHtml + matchHtml + essayHtml;
+    }
+
+    function selectPg(no, optIdx) {
+      if (isExamSubmitted) return;
+      userPgAnswers[no] = optIdx;
+      for (let i = 0; i < 4; i++) {
+        const el = document.getElementById(`pg-${no}-opt-${i}`);
+        if (i === optIdx) {
+          el.className = 'flex items-start gap-3 p-3 rounded-2xl border-2 border-geo-main bg-sky-50 cursor-pointer transition text-xs sm:text-sm font-semibold text-slate-900';
+        } else {
+          el.className = 'flex items-start gap-3 p-3 rounded-2xl border border-slate-200 hover:bg-slate-50 cursor-pointer transition text-xs sm:text-sm text-slate-700';
+        }
+      }
+      updateProgress();
+    }
+
+    function selectMatch(no, val) {
+      if (val) userMatchAnswers[no] = val;
+      else delete userMatchAnswers[no];
+      updateProgress();
+    }
+
+    function inputEssay(no, val) {
+      if (val.trim().length > 0) userEssayAnswers[no] = val.trim();
+      else delete userEssayAnswers[no];
+      updateProgress();
+    }
+
+    function toggleEssayKey(no) {
+      document.getElementById(`exp-essay-${no}`).classList.toggle('hidden');
+    }
+
+    function updateProgress() {
+      let count = 0;
+      for (let i = 1; i <= 40; i++) {
+        const navBox = document.getElementById(`nav-box-${i}`);
+        const answered = (i <= 25 && userPgAnswers[i] !== undefined)
+                      || (i >= 26 && i <= 35 && userMatchAnswers[i])
+                      || (i >= 36 && userEssayAnswers[i]);
+        if (answered) {
+          count++;
+          if (!isExamSubmitted) {
+            navBox.className = 'h-8 rounded-lg border border-geo-main bg-geo-main text-xs font-bold text-white flex items-center justify-center transition';
+          }
+        } else if (!isExamSubmitted) {
+          navBox.className = 'h-8 rounded-lg border border-slate-200 bg-slate-50 hover:bg-sky-100 text-xs font-bold text-slate-700 flex items-center justify-center transition';
+        }
+      }
+      document.getElementById('answered-count').textContent = count;
+      document.getElementById('progress-bar').style.width = `${(count / 40) * 100}%`;
+    }
+
+    function submitExam() {
+      isExamSubmitted = true;
+      let correctPg = 0;
+      let correctMatch = 0;
+      let filledEssay = 0;
+
+      // Koreksi PG (25 soal x 2 poin = 50)
+      pgQuestions.forEach((item) => {
+        const chosen = userPgAnswers[item.no];
+        const navBox = document.getElementById(`nav-box-${item.no}`);
+        document.getElementById(`exp-pg-${item.no}`).classList.remove('hidden');
+
+        if (chosen === item.ans) {
+          correctPg++;
+          navBox.className = 'h-8 rounded-lg bg-emerald-500 text-white text-xs font-bold flex items-center justify-center';
+        } else {
+          navBox.className = 'h-8 rounded-lg bg-rose-500 text-white text-xs font-bold flex items-center justify-center';
+        }
+
+        for (let i = 0; i < 4; i++) {
+          const optEl = document.getElementById(`pg-${item.no}-opt-${i}`);
+          if (i === item.ans) {
+            optEl.className = 'flex items-start gap-3 p-3 rounded-2xl border-2 border-emerald-500 bg-emerald-50 text-xs sm:text-sm font-bold text-emerald-950';
+          } else if (i === chosen && chosen !== item.ans) {
+            optEl.className = 'flex items-start gap-3 p-3 rounded-2xl border-2 border-rose-400 bg-rose-50 text-xs sm:text-sm text-rose-900 line-through';
+          }
+        }
+      });
+
+      // Koreksi Menjodohkan (10 soal x 2.5 poin = 25)
+      matchingQuestions.forEach((item) => {
+        const chosen = userMatchAnswers[item.no];
+        const selectEl = document.getElementById(`match-select-${item.no}`);
+        const navBox = document.getElementById(`nav-box-${item.no}`);
+        document.getElementById(`exp-match-${item.no}`).classList.remove('hidden');
+        selectEl.disabled = true;
+
+        if (chosen === item.ans) {
+          correctMatch++;
+          selectEl.className = 'w-full px-3 py-2.5 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-xs sm:text-sm font-bold text-emerald-900';
+          navBox.className = 'h-8 rounded-lg bg-emerald-500 text-white text-xs font-bold flex items-center justify-center';
+        } else {
+          selectEl.className = 'w-full px-3 py-2.5 rounded-xl bg-rose-50 border-2 border-rose-400 text-xs sm:text-sm font-bold text-rose-900';
+          navBox.className = 'h-8 rounded-lg bg-rose-500 text-white text-xs font-bold flex items-center justify-center';
+        }
+      });
+
+      // Uraian (5 soal x 5 poin = 25)
+      essayQuestions.forEach((item) => {
+        document.getElementById(`exp-essay-${item.no}`).classList.remove('hidden');
+        const navBox = document.getElementById(`nav-box-${item.no}`);
+        if (userEssayAnswers[item.no] && userEssayAnswers[item.no].length >= 10) {
+          filledEssay++;
+          navBox.className = 'h-8 rounded-lg bg-amber-500 text-white text-xs font-bold flex items-center justify-center';
+        }
+      });
+
+      const totalScore = Math.round((correctPg * 2) + (correctMatch * 2.5) + (filledEssay * 5));
+      const banner = document.getElementById('score-banner');
+      banner.classList.remove('hidden');
+      document.getElementById('final-score').textContent = totalScore;
+      document.getElementById('obj-score-detail').textContent = `${correctPg + correctMatch} / 35 Benar`;
+      document.getElementById('score-summary').textContent =
+        `Rincian: Pilihan Ganda benar ${correctPg}/25, Menjodohkan benar ${correctMatch}/10, dan Uraian terjawab ${filledEssay}/5. Pembahasan lengkap sudah terbuka di bawah setiap soal!`;
+
+      const kkmEl = document.getElementById('kkm-status');
+      if (totalScore >= 75) {
+        kkmEl.textContent = 'MELAMPAUI KKM 🎉';
+        kkmEl.className = 'text-base font-bold text-emerald-600';
+      } else {
+        kkmEl.textContent = 'PERLU LATIHAN LAGI';
+        kkmEl.className = 'text-base font-bold text-amber-600';
+      }
+
+      openModal(
+        totalScore >= 75 ? 'Hebat! Kamu Siap Ujian Besok!' : 'Terus Berlatih, Pasti Bisa!',
+        `Skor simulasi ASAS IPS kamu adalah ${totalScore} dari 100. Seluruh kunci jawaban dan pembahasan telah dibuka di bawah setiap soal.`
+      );
+      banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function resetExam() {
+      isExamSubmitted = false;
+      userPgAnswers = {};
+      userMatchAnswers = {};
+      userEssayAnswers = {};
+      document.getElementById('score-banner').classList.add('hidden');
+      renderExam();
+      updateProgress();
+      secondsLeft = 120 * 60;
+    }
+
+    // =========================================================================
+    // 4. NAVIGASI TAB, FILTER MODUL, TIMER & MODAL
+    // =========================================================================
+    function switchTab(tabName) {
+      ['rangkuman', 'jelajah', 'ujian', 'kunci'].forEach((name) => {
+        const view = document.getElementById(`view-${name}`);
+        const btn = document.getElementById(`tab-btn-${name}`);
+        if (name === tabName) {
+          view.classList.remove('hidden');
+          btn.className = 'main-tab-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-slate-900 text-white shadow-xs';
+        } else {
+          view.classList.add('hidden');
+          btn.className = 'main-tab-btn inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all bg-white text-slate-700 hover:bg-sky-50 border border-slate-200';
+        }
+      });
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function filterModul(modulId) {
+      document.querySelectorAll('.filter-modul-btn').forEach((btn) => {
+        if (btn.getAttribute('data-modul') === modulId) {
+          btn.classList.add('ring-2', 'ring-offset-1', 'ring-slate-900');
+        } else {
+          btn.classList.remove('ring-2', 'ring-offset-1', 'ring-slate-900');
+        }
+      });
+
+      document.querySelectorAll('.modul-section').forEach((sec) => {
+        if (modulId === 'all' || sec.getAttribute('data-modul-id') === modulId) {
+          sec.classList.remove('hidden');
+        } else {
+          sec.classList.add('hidden');
+        }
+      });
+    }
+
+    function searchMateri() {
+      const q = document.getElementById('searchInput').value.toLowerCase().trim();
+      document.querySelectorAll('.modul-section').forEach((sec) => sec.classList.remove('hidden'));
+      document.querySelectorAll('.materi-card').forEach((card) => {
+        if (!q || card.textContent.toLowerCase().includes(q)) {
+          card.classList.remove('hidden');
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+    }
+
+    let secondsLeft = 120 * 60;
+    setInterval(() => {
+      const viewUjian = document.getElementById('view-ujian');
+      if (viewUjian.classList.contains('hidden') || isExamSubmitted) return;
+      if (secondsLeft > 0) {
+        secondsLeft--;
+        const mins = String(Math.floor(secondsLeft / 60)).padStart(2, '0');
+        const secs = String(secondsLeft % 60).padStart(2, '0');
+        document.getElementById('exam-timer').textContent = `${mins}:${secs}`;
+      }
+    }, 1000);
+
+    function openModal(title, body) {
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').textContent = body;
+      const modal = document.getElementById('custom-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('custom-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderEraExplorer();
+      renderQuickCards();
+      renderExam();
+      renderFullKeyTab();
+    });
+  </script>
+</body>
+</html>
